@@ -113,6 +113,33 @@
   .faq[open] summary::after { transform: rotate(45deg); }
 }
 
+/* ───────────── En-tête ───────────── */
+.skip-link {
+  position: absolute; left: 1rem; top: -4rem; z-index: 100; padding: .75rem 1.25rem; border-radius: 999px;
+  background: var(--color-ink); color: #fff; font-weight: 600; font-size: .875rem; transition: top .2s;
+}
+.skip-link:focus { top: 1rem; }
+.site-header {
+  position: fixed; inset-inline: 0; top: 0; z-index: 50; color: var(--color-ink);
+  background: rgb(251 250 247 / .92); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--color-line);
+  transition: background-color .4s, color .4s, border-color .4s, box-shadow .4s;
+}
+.site-header.is-top { background: transparent; border-color: transparent; color: #fff; backdrop-filter: none; -webkit-backdrop-filter: none; }
+.site-header.is-top .nav-link { color: rgb(255 255 255 / .78); }
+.site-header.is-top .nav-link:hover, .site-header.is-top .nav-link[aria-current="page"] { color: #fff; }
+.site-header .logo { mix-blend-mode: multiply; transition: filter .4s; }
+.site-header.is-top .logo, .site-footer .logo { filter: invert(1); mix-blend-mode: screen; }
+.btn-header { background: var(--color-ink); color: #fff; }
+.btn-header:hover { background: var(--color-brass-dark); }
+.site-header.is-top .btn-header { background: #fff; color: var(--color-ink); }
+.site-header.is-top .btn-header:hover { background: var(--color-brass-light); }
+.burger { display: grid; gap: 5px; width: 22px; }
+.burger span { display: block; height: 2px; border-radius: 2px; background: currentColor; transition: transform .3s, opacity .3s; }
+[aria-expanded="true"] .burger span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+[aria-expanded="true"] .burger span:nth-child(2) { opacity: 0; }
+[aria-expanded="true"] .burger span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
 /* ───────────── Animations ───────────── */
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s var(--ease-out-soft), transform .8s var(--ease-out-soft); }
 .reveal.is-visible { opacity: 1; transform: none; }

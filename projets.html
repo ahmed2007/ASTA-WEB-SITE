@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" class="no-js">
 <head>
     <meta charset="UTF-8">
+    <script>document.documentElement.classList.replace('no-js', 'js');</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nos Projets - ASTA Architecture</title>
     <meta name="description" content="Découvrez nos réalisations architecturales : maisons contemporaines, bâtiments commerciaux, rénovations et projets innovants par ASTA.">
@@ -15,47 +16,53 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap">
     <link rel="stylesheet" href="css/output.css">
 </head>
-<body class="bg-white">
-    <!-- Navigation -->
-    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-sm shadow-lg">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center py-4">
-                <!-- Logo -->
-                <div class="flex items-center">
-                    <a href="index.html" class="text-2xl font-bold text-gray-800">
-                        <span class="text-blue-600">ASTA</span>
-                    </a>
-                </div>
+<body>
+    <a href="#contenu" class="skip-link">Aller au contenu</a>
 
-                <!-- Menu Desktop -->
-                <div class="hidden md:flex space-x-8">
-                    <a href="index.html" class="text-gray-700 hover:text-blue-600 font-medium transition">Accueil</a>
-                    <a href="services.html" class="text-gray-700 hover:text-blue-600 font-medium transition">Services</a>
-                    <a href="projets.html" class="text-blue-600 font-semibold">Projets</a>
-                    <a href="apropos.html" class="text-gray-700 hover:text-blue-600 font-medium transition">À propos</a>
-                    <a href="contact.html" class="text-gray-700 hover:text-blue-600 font-medium transition">Contact</a>
-                </div>
+    <!-- En-tête (identique sur toutes les pages) -->
+    <header class="site-header is-top" data-header>
+        <div class="container-site flex h-20 items-center justify-between gap-6">
+            <a href="index.html" class="flex items-center gap-3" aria-label="ASTA — retour à l'accueil">
+                <img src="img/logo.jpeg" alt="" width="48" height="48" class="logo h-12 w-12 rounded-md object-cover">
+                <span class="leading-none">
+                    <span class="block font-display text-2xl tracking-wide">ASTA</span>
+                    <span class="mt-1 block text-[10px] font-semibold uppercase tracking-[0.22em] opacity-70">Architecture &amp; Synthèse</span>
+                </span>
+            </a>
 
-                <!-- Menu Burger -->
-                <div class="md:hidden">
-                    <button id="mobile-menu-button" class="text-gray-700 hover:text-blue-600">
-                        <i class="fas fa-bars text-xl"></i>
-                    </button>
-                </div>
-            </div>
+            <nav aria-label="Navigation principale" class="hidden md:block">
+                <ul class="flex items-center gap-8">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="projets.html" class="nav-link" aria-current="page">Projets</a></li>
+                    <li><a href="apropos.html" class="nav-link">L'atelier</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
 
-            <!-- Menu Mobile -->
-            <div id="mobile-menu" class="md:hidden hidden pb-4">
-                <div class="flex flex-col space-y-2">
-                    <a href="index.html" class="text-gray-700 hover:text-blue-600 font-medium transition py-2">Accueil</a>
-                    <a href="services.html" class="text-gray-700 hover:text-blue-600 font-medium transition py-2">Services</a>
-                    <a href="projets.html" class="text-blue-600 font-semibold py-2">Projets</a>
-                    <a href="apropos.html" class="text-gray-700 hover:text-blue-600 font-medium transition py-2">À propos</a>
-                    <a href="contact.html" class="text-gray-700 hover:text-blue-600 font-medium transition py-2">Contact</a>
-                </div>
-            </div>
+            <a href="contact.html" class="btn btn-header hidden px-5 py-2.5 lg:inline-flex">Prendre rendez-vous</a>
+
+            <button type="button" class="-mr-2 p-2 md:hidden" data-menu-toggle aria-expanded="false" aria-controls="menu-mobile" aria-label="Ouvrir le menu">
+                <span class="burger" aria-hidden="true"><span></span><span></span><span></span></span>
+            </button>
         </div>
-    </nav>
+
+        <nav id="menu-mobile" class="border-t border-line bg-paper md:hidden" aria-label="Navigation mobile" hidden>
+            <div class="container-site pb-8 pt-2">
+                <ul>
+                    <li><a href="index.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-brass">Accueil</a></li>
+                    <li><a href="services.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-brass">Services</a></li>
+                    <li><a href="projets.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-brass" aria-current="page">Projets</a></li>
+                    <li><a href="apropos.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-brass">L'atelier</a></li>
+                    <li><a href="contact.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-brass">Contact</a></li>
+                </ul>
+                <a href="contact.html" class="btn-primary mt-8 w-full">Prendre rendez-vous</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="contenu">
+
 
     <!-- Hero Section -->
     <section class="page-hero h-96 flex items-center justify-center text-white relative">
@@ -423,64 +430,61 @@
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="bg-gray-800 text-white py-12">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-4 gap-8">
-                <div>
-                    <div class="text-2xl font-bold mb-4">
-                        <span class="text-blue-400">ASTA</span>
-                    </div>
-                    <p class="text-gray-300 mb-4">
-                        Atelier d'Architecture et de Synthèse - Créateur d'espaces innovants et durables.
+    </main>
+
+    <!-- Pied de page (identique sur toutes les pages) -->
+    <footer class="site-footer bg-ink text-white/70">
+        <div class="container-site py-16 md:py-20">
+            <div class="grid gap-12 md:grid-cols-2 lg:grid-cols-12">
+                <div class="lg:col-span-4">
+                    <a href="index.html" class="inline-flex items-center gap-3 text-white" aria-label="ASTA — retour à l'accueil">
+                        <img src="img/logo.jpeg" alt="" width="48" height="48" class="logo h-12 w-12 rounded-md object-cover" loading="lazy">
+                        <span class="font-display text-2xl">ASTA</span>
+                    </a>
+                    <p class="mt-6 max-w-sm leading-relaxed">
+                        Atelier d'Architecture et de Synthèse. Nous concevons des lieux justes, durables et lumineux, de l'esquisse à la remise des clés.
                     </p>
-                    <div class="flex space-x-4">
-                        <a href="#" class="text-gray-300 hover:text-blue-400 transition">
-                            <i class="fab fa-facebook-f"></i>
-                        </a>
-                        <a href="#" class="text-gray-300 hover:text-blue-400 transition">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                        <a href="#" class="text-gray-300 hover:text-blue-400 transition">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <div>
-                    <h3 class="font-semibold mb-4">Services</h3>
-                    <ul class="space-y-2 text-gray-300">
-                        <li><a href="services.html" class="hover:text-blue-400 transition">Conception Architecturale</a></li>
-                        <li><a href="services.html" class="hover:text-blue-400 transition">Architecture Résidentielle</a></li>
-                        <li><a href="services.html" class="hover:text-blue-400 transition">Architecture Commerciale</a></li>
-                        <li><a href="services.html" class="hover:text-blue-400 transition">Modélisation 3D</a></li>
+                    <ul class="mt-6 flex gap-3" aria-label="Réseaux sociaux">
+                        <li><a href="#" aria-label="Facebook" class="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 transition hover:border-brass-light hover:text-brass-light"><i class="fab fa-facebook-f" aria-hidden="true"></i></a></li>
+                        <li><a href="#" aria-label="Instagram" class="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 transition hover:border-brass-light hover:text-brass-light"><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+                        <li><a href="#" aria-label="LinkedIn" class="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 transition hover:border-brass-light hover:text-brass-light"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a></li>
                     </ul>
                 </div>
 
-                <div>
-                    <h3 class="font-semibold mb-4">Navigation</h3>
-                    <ul class="space-y-2 text-gray-300">
-                        <li><a href="index.html" class="hover:text-blue-400 transition">Accueil</a></li>
-                        <li><a href="services.html" class="hover:text-blue-400 transition">Services</a></li>
-                        <li><a href="projets.html" class="hover:text-blue-400 transition">Projets</a></li>
-                        <li><a href="apropos.html" class="hover:text-blue-400 transition">À propos</a></li>
-                        <li><a href="contact.html" class="hover:text-blue-400 transition">Contact</a></li>
+                <div class="lg:col-span-2 lg:col-start-6">
+                    <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-white">Atelier</h2>
+                    <ul class="mt-5 space-y-3 text-sm">
+                        <li><a href="index.html" class="transition hover:text-white">Accueil</a></li>
+                        <li><a href="services.html" class="transition hover:text-white">Services</a></li>
+                        <li><a href="projets.html" class="transition hover:text-white">Projets</a></li>
+                        <li><a href="apropos.html" class="transition hover:text-white">L'atelier</a></li>
+                        <li><a href="contact.html" class="transition hover:text-white">Contact</a></li>
                     </ul>
                 </div>
 
-                <div>
-                    <h3 class="font-semibold mb-4">Contact</h3>
-                    <div class="space-y-2 text-gray-300">
-                        <p>123 Avenue de l'Architecture</p>
-                        <p>75001 Paris, France</p>
-                        <p>+33 1 23 45 67 89</p>
-                        <p>contact@asta-architecture.fr</p>
-                    </div>
+                <div class="lg:col-span-2">
+                    <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-white">Expertises</h2>
+                    <ul class="mt-5 space-y-3 text-sm">
+                        <li><a href="services.html#conception" class="transition hover:text-white">Conception</a></li>
+                        <li><a href="services.html#residentiel" class="transition hover:text-white">Résidentiel</a></li>
+                        <li><a href="services.html#tertiaire" class="transition hover:text-white">Tertiaire &amp; commerces</a></li>
+                        <li><a href="services.html#durable" class="transition hover:text-white">Architecture durable</a></li>
+                    </ul>
+                </div>
+
+                <div class="lg:col-span-3">
+                    <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-white">Nous trouver</h2>
+                    <address class="mt-5 space-y-3 text-sm not-italic">
+                        <p>123 avenue de l'Architecture<br>75001 Paris, France</p>
+                        <p><a href="tel:+33123456789" class="transition hover:text-white">+33 1 23 45 67 89</a></p>
+                        <p><a href="mailto:contact@asta-architecture.fr" class="transition hover:text-white">contact@asta-architecture.fr</a></p>
+                    </address>
                 </div>
             </div>
 
-            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-300">
-                <p>&copy; 2024 ASTA - Atelier d'Architecture et de Synthèse. Tous droits réservés.</p>
+            <div class="mt-16 flex flex-col gap-4 border-t border-white/10 pt-8 text-xs sm:flex-row sm:items-center sm:justify-between">
+                <p>&copy; <span data-year>2026</span> ASTA — Atelier d'Architecture et de Synthèse. Tous droits réservés.</p>
+                <a href="#contenu" class="transition hover:text-white">Haut de page ↑</a>
             </div>
         </div>
     </footer>
