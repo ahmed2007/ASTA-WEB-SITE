@@ -164,11 +164,3 @@ dialog.project-dialog::backdrop { background: rgb(26 28 26 / .7); backdrop-filte
 dialog.project-dialog[open] { animation: dialog-in .35s var(--ease-out-soft); }
 @keyframes dialog-in { from { opacity: 0; transform: translateY(16px) scale(.98); } }
 body:has(dialog[open]) { overflow: hidden; }
-
-/* ── Ancien balisage (temporaire, supprimé quand toutes les pages sont refaites) ── */
-.hero-bg {
-  background: linear-gradient(135deg, rgb(0 0 0 / .7), rgb(0 0 0 / .4)),
-    url('https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=2070&q=80') center / cover;
-}
-.fade-in { opacity: 0; transform: translateY(30px); transition: opacity .6s ease, transform .6s ease; }
-.fade-in.visible { opacity: 1; transform: none; }
