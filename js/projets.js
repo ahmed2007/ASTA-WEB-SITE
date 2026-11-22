@@ -1,0 +1,97 @@
+// Portfolio : grille filtrable + fiche détaillée en <dialog>. Données : js/projets-data.js
+(() => {
+  const projets = window.ASTA_PROJETS || [];
+  const categories = window.ASTA_CATEGORIES || {};
+  const grille = document.querySelector('[data-projets-grille]');
+  const filtres = document.querySelectorAll('[data-filtre]');
+  const compteur = document.querySelector('[data-projets-compteur]');
+  const dialogue = document.querySelector('[data-projet-dialog]');
+  if (!grille || !dialogue) return;
+
+  const echapper = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  let courant = -1;
+
+  // ── Grille ──
+  grille.innerHTML = projets.map((p) => `
+    <li class="reveal" data-categories="${p.categories.join(' ')}">
+      <article class="group relative h-full overflow-hidden rounded-2xl border border-line bg-white transition duration-300 hover:-translate-y-1 hover:shadow-[0_20px_50px_-20px_rgb(26_28_26/0.25)]">
+        <div class="relative overflow-hidden">
+          <img src="${p.image}" alt="${echapper(p.alt)}" loading="lazy" width="1200" height="800"
+               class="aspect-[4/3] w-full bg-stone object-cover transition duration-700 group-hover:scale-105">
+          <span class="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-ink">${echapper(categories[p.categories[0]])}</span>
+        </div>
+        <div class="p-6">
+          <p class="text-xs uppercase tracking-[0.2em] text-mute">${echapper(p.lieu)} · ${p.annee}</p>
+          <h3 class="title-md mt-2 text-2xl">${echapper(p.titre)}</h3>
+          <p class="mt-3 leading-relaxed text-ink-soft">${echapper(p.resume)}</p>
+          <button type="button" class="link-arrow mt-6 after:absolute after:inset-0" data-ouvrir="${p.id}">
+            Voir le projet<span class="sr-only"> ${echapper(p.titre)}</span> <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </article>
+    </li>`).join('');
+
+  // ── Filtres ──
+  const filtrer = (cle) => {
+    let visibles = 0;
+    grille.querySelectorAll('li').forEach((li) => {
+      const ok = cle === 'tous' || li.dataset.categories.split(' ').includes(cle);
+      li.hidden = !ok;
+      if (ok) { visibles += 1; li.classList.add('is-visible'); }
+    });
+    filtres.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filtre === cle)));
+    if (compteur) compteur.textContent = `${visibles} projet${visibles > 1 ? 's' : ''}`;
+  };
+  filtres.forEach((b) => b.addEventListener('click', () => filtrer(b.dataset.filtre)));
+  filtrer('tous');
+
+  // ── Fiche détaillée ──
+  const remplir = (i) => {
+    const p = projets[i];
+    courant = i;
+    dialogue.querySelector('[data-d-image]').src = p.image.replace('w=1200', 'w=1600');
+    dialogue.querySelector('[data-d-image]').alt = p.alt;
+    dialogue.querySelector('[data-d-categorie]').textContent = p.categories.map((c) => categories[c]).join(' · ');
+    dialogue.querySelector('[data-d-titre]').textContent = p.titre;
+    dialogue.querySelector('[data-d-description]').textContent = p.description;
+    dialogue.querySelector('[data-d-lieu]').textContent = p.lieu;
+    dialogue.querySelector('[data-d-annee]').textContent = p.annee;
+    dialogue.querySelector('[data-d-surface]').textContent = p.surface;
+    dialogue.querySelector('[data-d-points]').innerHTML = p.points.map((t) => `<li class="flex gap-3"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brass"></span>${echapper(t)}</li>`).join('');
+    dialogue.scrollTop = 0;
+    history.replaceState(null, '', `#${p.id}`);
+  };
+  const ouvrir = (id) => {
+    const i = projets.findIndex((p) => p.id === id);
+    if (i < 0) return;
+    remplir(i);
+    if (!dialogue.open) dialogue.showModal();
+    dialogue.querySelector('[data-d-fermer]').focus();
+  };
+  const voisin = (pas) => {
+    const visibles = projets.map((p, i) => i).filter((i) => !grille.children[i].hidden);
+    const pos = visibles.indexOf(courant);
+    remplir(visibles[(pos + pas + visibles.length) % visibles.length]);
+  };
+
+  grille.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-ouvrir]');
+    if (b) ouvrir(b.dataset.ouvrir);
+  });
+  dialogue.querySelector('[data-d-fermer]').addEventListener('click', () => dialogue.close());
+  dialogue.querySelector('[data-d-prec]').addEventListener('click', () => voisin(-1));
+  dialogue.querySelector('[data-d-suiv]').addEventListener('click', () => voisin(1));
+  dialogue.addEventListener('click', (e) => { if (e.target === dialogue) dialogue.close(); }); // clic sur le fond
+  dialogue.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') voisin(1);
+    if (e.key === 'ArrowLeft') voisin(-1);
+  });
+  dialogue.addEventListener('close', () => {
+    history.replaceState(null, '', location.pathname);
+    grille.querySelector(`[data-ouvrir="${projets[courant]?.id}"]`)?.focus();
+  });
+
+  // Lien direct : projets.html#villa-vincennes
+  if (location.hash) ouvrir(decodeURIComponent(location.hash.slice(1)));
+  window.addEventListener('hashchange', () => ouvrir(decodeURIComponent(location.hash.slice(1))));
+})();

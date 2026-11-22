@@ -57,7 +57,7 @@ Ton : sobre, élégant, « atelier d'architecture » — beaucoup de blanc, de b
 - [x] **A2** — Système visuel : couleurs, typographies, composants (boutons, cartes, titres de section, champs).
 - [x] **A3** — En-tête et pied de page communs aux 5 pages : menu mobile accessible, page active, lien d'évitement, logo corrigé.
 - [x] **A4** — Accueil refait : hero, chiffres, services, réalisations, processus, témoignage, appel à l'action.
-- [ ] **A5** — Projets : filtres et fiche modale fonctionnels (bugs : fonctions absentes), données dans `js/projets-data.js`, accessibilité clavier.
+- [x] **A5** — Projets : filtres et fiche modale fonctionnels (bugs : fonctions absentes), données dans `js/projets-data.js`, accessibilité clavier.
 - [ ] **A6** — Services, À propos, Contact refaits ; FAQ en `<details>` ; formulaire validé avec retour visible (plus d'`alert`).
 - [ ] **A7** — SEO et qualité : métadonnées Open Graph, favicon, `sitemap.xml`, `robots.txt`, `404.html`, chiffres cohérents, `loading="lazy"`.
 - [ ] **A8** — Contenus réels (D3, D4) — bloqué : informations d'Ahmed.
