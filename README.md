@@ -10,6 +10,7 @@ npm run dev      # recompile css/output.css à chaque modification
 npm run build    # compilation minifiée de css/output.css
 npm run check    # vérifie liens internes, ressources locales, alt, h1
 npm run serve    # sert le site sur http://localhost:4173
+npm run build:site  # build de publication → dist/ (utilisé par Vercel, voir vercel.json)
 ```
 
 ## Structure
@@ -32,6 +33,6 @@ Pour Claude Code : voir `CLAUDE.md`, les skills `/reprendre`, `/cloturer-tache`,
 - **À faire (bloqué par Ahmed)** :
   - A8 / D3–D4 : contenus réels (coordonnées, équipe, projets, chiffres, témoignage, liens réseaux sociaux, domaine). Les contenus actuels sont des exemples.
   - A9 / D2 : service d'envoi du formulaire (ensuite : `data-endpoint` sur le `<form>` de `contact.html`).
-  - A10 / D1 : hébergement (Vercel ou GitHub Pages), puis `/deployer`.
+  - A10 : Vercel configuré (`vercel.json` → `dist/`). Valider l'aperçu de la branche, puis passer en production (merge sur `main`, avec ton accord).
 - **Non vérifié** : affichage des photos Unsplash et des icônes Font Awesome (hôtes bloqués depuis le conteneur de développement).
 - **En ligne** : pas encore.

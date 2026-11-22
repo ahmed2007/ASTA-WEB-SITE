@@ -6,7 +6,9 @@
     "dev": "tailwindcss -i css/input.css -o css/output.css --watch",
     "build": "tailwindcss -i css/input.css -o css/output.css --minify",
     "check": "node scripts/verifier.mjs",
-    "serve": "node scripts/serve.mjs 4173"
+    "serve": "node scripts/serve.mjs 4173",
+    "build:site": "npm run build && npm run check && node scripts/publier.mjs",
+    "serve:dist": "cd dist && node ../scripts/serve.mjs 4174"
   },
   "repository": {
     "type": "git",

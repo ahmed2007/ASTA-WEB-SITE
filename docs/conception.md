@@ -43,7 +43,7 @@ Ton : sobre, élégant, « atelier d'architecture » — beaucoup de blanc, de b
 
 ## Décisions en attente (à trancher par Ahmed)
 
-- **D1 — Hébergement** : Vercel ou GitHub Pages ?
+- **D1 — Hébergement** : ✅ Vercel (projet `asta-web-site` relié au dépôt, déploiement à chaque push). Build : `npm run build:site` → `dist/` (`vercel.json`).
 - **D2 — Envoi du formulaire** : service tiers (Formspree, Web3Forms…) ou fonction serverless ? En attendant, le formulaire
   valide les champs puis ouvre la messagerie (`mailto:`) avec le message pré-rempli.
 - **D3 — Contenus réels** : adresse, téléphone, e-mail, équipe (noms, photos), projets réels, chiffres réels.
@@ -62,4 +62,4 @@ Ton : sobre, élégant, « atelier d'architecture » — beaucoup de blanc, de b
 - [x] **A7** — SEO et qualité : métadonnées Open Graph, favicon, `sitemap.xml`, `robots.txt`, `404.html`, chiffres cohérents, `loading="lazy"`.
 - [ ] **A8** — Contenus réels (D3, D4) — bloqué : informations d'Ahmed.
 - [ ] **A9** — Envoi réel du formulaire (D2) — bloqué : choix du service + clé.
-- [ ] **A10** — Mise en ligne (`/deployer`, D1) — bloqué : choix de l'hébergeur + accord.
+- [ ] **A10** — Mise en ligne (`/deployer`) : configuration Vercel faite (`dist/`), reste à valider l'aperçu puis passer en production (accord).

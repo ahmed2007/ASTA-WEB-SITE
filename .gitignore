@@ -10,3 +10,6 @@ node_modules/
 .DS_Store
 *.log
 .claude/settings.local.json
+
+# Sortie de publication (générée par npm run build:site)
+dist/
