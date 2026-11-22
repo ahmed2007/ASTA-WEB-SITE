@@ -53,7 +53,7 @@ Ton : sobre, élégant, « atelier d'architecture » — beaucoup de blanc, de b
 ## Plan de tâches
 
 - [x] **A0** — Mise en place jour 1 : CLAUDE.md, docs, `.gitignore`, hook anti-secrets (testé en session), 3 skills.
-- [ ] **A1** — Build Tailwind v4 propre (`npm run build`), suppression du CDN et des fichiers CSS morts, script `npm run check`.
+- [x] **A1** — Build Tailwind v4 propre (`npm run build`), suppression du CDN et des fichiers CSS morts, script `npm run check`.
 - [ ] **A2** — Système visuel : couleurs, typographies, composants (boutons, cartes, titres de section, champs).
 - [ ] **A3** — En-tête et pied de page communs aux 5 pages : menu mobile accessible, page active, lien d'évitement, logo corrigé.
 - [ ] **A4** — Accueil refait : hero, chiffres, services, réalisations, processus, témoignage, appel à l'action.

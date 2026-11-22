@@ -1,10 +1,12 @@
 {
   "name": "asta-web-site",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Site vitrine de l’Atelier ASTA — Architecture et Synthèse",
   "scripts": {
-    "start": "npx @tailwindcss/cli -i style.css -o output.css --watch"
+    "dev": "tailwindcss -i css/input.css -o css/output.css --watch",
+    "build": "tailwindcss -i css/input.css -o css/output.css --minify",
+    "check": "node scripts/verifier.mjs",
+    "serve": "node scripts/serve.mjs 4173"
   },
   "repository": {
     "type": "git",
@@ -20,5 +22,6 @@
   "devDependencies": {
     "@tailwindcss/cli": "^4.1.11",
     "tailwindcss": "^4.1.11"
-  }
+  },
+  "private": true
 }
