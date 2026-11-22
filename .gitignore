@@ -1,1 +1,12 @@
-node_modules
+# Secrets — jamais commités
+.env
+.env.*
+!.env.example
+
+# Dépendances et build
+node_modules/
+
+# Divers
+.DS_Store
+*.log
+.claude/settings.local.json
