@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://asta-architecture.fr/sitemap.xml

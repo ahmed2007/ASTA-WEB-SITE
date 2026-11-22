@@ -59,7 +59,7 @@ Ton : sobre, élégant, « atelier d'architecture » — beaucoup de blanc, de b
 - [x] **A4** — Accueil refait : hero, chiffres, services, réalisations, processus, témoignage, appel à l'action.
 - [x] **A5** — Projets : filtres et fiche modale fonctionnels (bugs : fonctions absentes), données dans `js/projets-data.js`, accessibilité clavier.
 - [x] **A6** — Services, À propos, Contact refaits ; FAQ en `<details>` ; formulaire validé avec retour visible (plus d'`alert`).
-- [ ] **A7** — SEO et qualité : métadonnées Open Graph, favicon, `sitemap.xml`, `robots.txt`, `404.html`, chiffres cohérents, `loading="lazy"`.
+- [x] **A7** — SEO et qualité : métadonnées Open Graph, favicon, `sitemap.xml`, `robots.txt`, `404.html`, chiffres cohérents, `loading="lazy"`.
 - [ ] **A8** — Contenus réels (D3, D4) — bloqué : informations d'Ahmed.
 - [ ] **A9** — Envoi réel du formulaire (D2) — bloqué : choix du service + clé.
 - [ ] **A10** — Mise en ligne (`/deployer`, D1) — bloqué : choix de l'hébergeur + accord.

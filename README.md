@@ -28,6 +28,10 @@ Pour Claude Code : voir `CLAUDE.md`, les skills `/reprendre`, `/cloturer-tache`,
 
 ## Reprendre ici
 
-- **Fait** : A0 (mise en place Claude Code).
-- **À faire** : A1 → A7 (refonte du site), puis A8–A10 bloquées par des décisions (voir `docs/conception.md`).
-- **En ligne** : pas encore (décision D1).
+- **Fait** : A0 → A7 (mise en place Claude Code, build Tailwind, système visuel, en-tête/pied communs, 5 pages refaites, portfolio filtrable + fiche, formulaire validé, SEO, 404).
+- **À faire (bloqué par Ahmed)** :
+  - A8 / D3–D4 : contenus réels (coordonnées, équipe, projets, chiffres, témoignage, liens réseaux sociaux, domaine). Les contenus actuels sont des exemples.
+  - A9 / D2 : service d'envoi du formulaire (ensuite : `data-endpoint` sur le `<form>` de `contact.html`).
+  - A10 / D1 : hébergement (Vercel ou GitHub Pages), puis `/deployer`.
+- **Non vérifié** : affichage des photos Unsplash et des icônes Font Awesome (hôtes bloqués depuis le conteneur de développement).
+- **En ligne** : pas encore.
