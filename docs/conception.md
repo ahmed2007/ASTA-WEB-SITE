@@ -62,4 +62,4 @@ Ton : sobre, élégant, « atelier d'architecture » — beaucoup de blanc, de b
 - [x] **A7** — SEO et qualité : métadonnées Open Graph, favicon, `sitemap.xml`, `robots.txt`, `404.html`, chiffres cohérents, `loading="lazy"`.
 - [ ] **A8** — Contenus réels (D3, D4) — bloqué : informations d'Ahmed.
 - [ ] **A9** — Envoi réel du formulaire (D2) — bloqué : choix du service + clé.
-- [ ] **A10** — Mise en ligne (`/deployer`) : configuration Vercel faite (`dist/`), reste à valider l'aperçu puis passer en production (accord).
+- [x] **A10** — Mise en ligne sur Vercel : https://asta-web-site.vercel.app (build `dist/`, aperçu validé puis production).

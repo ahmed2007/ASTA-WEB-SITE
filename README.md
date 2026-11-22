@@ -33,6 +33,5 @@ Pour Claude Code : voir `CLAUDE.md`, les skills `/reprendre`, `/cloturer-tache`,
 - **À faire (bloqué par Ahmed)** :
   - A8 / D3–D4 : contenus réels (coordonnées, équipe, projets, chiffres, témoignage, liens réseaux sociaux, domaine). Les contenus actuels sont des exemples.
   - A9 / D2 : service d'envoi du formulaire (ensuite : `data-endpoint` sur le `<form>` de `contact.html`).
-  - A10 : Vercel configuré (`vercel.json` → `dist/`). Valider l'aperçu de la branche, puis passer en production (merge sur `main`, avec ton accord).
 - **Non vérifié** : affichage des photos Unsplash et des icônes Font Awesome (hôtes bloqués depuis le conteneur de développement).
-- **En ligne** : pas encore.
+- **En ligne** : https://asta-web-site.vercel.app (production Vercel, `main` @ 0dc6de7, 22/11/2026) — ⚠ contenus d'exemple encore en ligne (A8).
