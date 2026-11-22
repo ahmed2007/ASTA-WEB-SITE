@@ -4,17 +4,22 @@
     <meta charset="UTF-8">
     <script>document.documentElement.classList.replace('no-js', 'js');</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ASTA - Atelier d'Architecture et de Synthèse</title>
-    <meta name="description" content="ASTA - Atelier d'Architecture et de Synthèse. Création d'espaces innovants et design architectural moderne. Contactez-nous pour vos projets.">
-    <meta name="keywords" content="architecture, design, synthèse, atelier, construction, rénovation, projet architectural">
-    
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Custom CSS -->
+    <title>ASTA — Atelier d'Architecture et de Synthèse · Paris</title>
+    <meta name="description" content="ASTA, atelier d'architecture à Paris : maisons, rénovations, bureaux et équipements publics. De l'esquisse à la remise des clés. Première consultation gratuite.">
+    <link rel="canonical" href="https://asta-architecture.fr/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="ASTA Architecture">
+    <meta property="og:title" content="ASTA — Atelier d'Architecture et de Synthèse">
+    <meta property="og:description" content="Des lieux justes, durables et lumineux, de l'esquisse à la remise des clés.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1200&h=630&q=80">
+    <meta name="theme-color" content="#1a1c1a">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="img/logo.jpeg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="css/output.css">
 </head>
 <body>
@@ -65,136 +70,216 @@
     <main id="contenu">
 
 
-    <!-- Hero Section -->
-    <section class="hero-bg min-h-screen flex items-center fade-in">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h1 class="text-4xl md:text-6xl font-bold text-white mb-6">
-                Atelier d'Architecture<br>
-                <span class="text-blue-400">et de Synthèse</span>
-            </h1>
-            <p class="text-xl md:text-2xl text-gray-200 mb-8 max-w-3xl mx-auto">
-                Créons ensemble des espaces qui inspirent et transforment votre vision en réalité architecturale
-            </p>
-            <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="projets.html" class="bg-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-700 transition">
-                    Découvrir nos projets
-                </a>
-                <a href="contact.html" class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-gray-800 transition">
-                    Nous contacter
-                </a>
-            </div>
-        </div>
-    </section>
+    <!-- Hero -->
+    <section class="relative isolate flex min-h-[100svh] items-end overflow-hidden bg-ink text-white">
+        <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=2070&q=80"
+             alt="Façade contemporaine en verre et béton" class="hero-media scale-105" fetchpriority="high">
+        <div class="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/60 to-ink/20"></div>
 
-    <!-- Services Preview Section -->
-    <section class="py-20 bg-gray-50 fade-in">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Nos Services</h2>
-                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
-                    De la conception à la réalisation, nous vous accompagnons dans tous vos projets architecturaux
+        <div class="container-site pb-16 pt-40 md:pb-24">
+            <div class="max-w-4xl">
+                <p class="eyebrow eyebrow-light reveal">Atelier d'architecture · Paris</p>
+                <h1 class="title-xl mt-6 reveal reveal-delay-1">
+                    Des lieux pensés<br class="hidden sm:block"> pour être <em class="text-brass-light">habités</em>.
+                </h1>
+                <p class="mt-8 max-w-2xl text-lg leading-relaxed text-white/80 md:text-xl reveal reveal-delay-2">
+                    ASTA conçoit maisons, rénovations, bureaux et équipements publics avec une même exigence :
+                    la justesse de l'espace, la lumière et la durabilité. De l'esquisse à la remise des clés.
                 </p>
-            </div>
-
-            <div class="grid md:grid-cols-3 gap-8 mb-12">
-                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition">
-                    <div class="text-blue-600 text-4xl mb-6">
-                        <i class="fas fa-drafting-compass"></i>
-                    </div>
-                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Conception Architecturale</h3>
-                    <p class="text-gray-600">Design innovant et personnalisé pour créer des espaces uniques qui reflètent votre vision.</p>
-                </div>
-
-                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition">
-                    <div class="text-blue-600 text-4xl mb-6">
-                        <i class="fas fa-home"></i>
-                    </div>
-                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Architecture Résidentielle</h3>
-                    <p class="text-gray-600">Maisons individuelles, rénovations et extensions pour optimiser votre espace de vie.</p>
-                </div>
-
-                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition">
-                    <div class="text-blue-600 text-4xl mb-6">
-                        <i class="fas fa-building"></i>
-                    </div>
-                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Architecture Commerciale</h3>
-                    <p class="text-gray-600">Bureaux, commerces et espaces professionnels adaptés à vos besoins d'entreprise.</p>
+                <div class="mt-10 flex flex-col gap-4 sm:flex-row reveal reveal-delay-3">
+                    <a href="projets.html" class="btn-light">Voir nos réalisations <span aria-hidden="true">→</span></a>
+                    <a href="contact.html" class="btn-outline-light">Consultation gratuite</a>
                 </div>
             </div>
 
-            <div class="text-center">
-                <a href="services.html" class="bg-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-700 transition">
-                    Voir tous nos services
-                </a>
-            </div>
+            <dl class="mt-16 grid grid-cols-2 gap-y-8 border-t border-white/15 pt-8 md:mt-24 md:grid-cols-4">
+                <div>
+                    <dt class="text-xs uppercase tracking-[0.2em] text-white/60">Projets livrés</dt>
+                    <dd class="mt-2 font-display text-4xl"><span data-count="150" data-suffix="+">150+</span></dd>
+                </div>
+                <div>
+                    <dt class="text-xs uppercase tracking-[0.2em] text-white/60">Années d'expérience</dt>
+                    <dd class="mt-2 font-display text-4xl"><span data-count="10" data-suffix="+">10+</span></dd>
+                </div>
+                <div>
+                    <dt class="text-xs uppercase tracking-[0.2em] text-white/60">Clients satisfaits</dt>
+                    <dd class="mt-2 font-display text-4xl"><span data-count="95" data-suffix="%">95%</span></dd>
+                </div>
+                <div>
+                    <dt class="text-xs uppercase tracking-[0.2em] text-white/60">Prix d'architecture</dt>
+                    <dd class="mt-2 font-display text-4xl"><span data-count="12">12</span></dd>
+                </div>
+            </dl>
         </div>
     </section>
 
-    <!-- Projets Preview Section -->
-    <section class="py-20 fade-in">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Nos Réalisations</h2>
-                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
-                    Découvrez quelques-uns de nos projets qui illustrent notre expertise et notre créativité
+    <!-- Manifeste -->
+    <section class="section">
+        <div class="container-site grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
+            <div class="lg:col-span-6 reveal">
+                <p class="eyebrow">L'atelier</p>
+                <h2 class="title-lg mt-5">Architecture <em class="text-brass">&amp;</em> synthèse</h2>
+                <p class="lead mt-6">
+                    Un bon projet naît de la synthèse : vos usages, votre budget, le site, les règles d'urbanisme
+                    et l'exigence environnementale. Notre rôle est de tout réunir dans un dessin simple et juste.
                 </p>
+                <p class="mt-5 leading-relaxed text-ink-soft">
+                    Depuis 2015, notre équipe d'architectes accompagne particuliers, entreprises et collectivités,
+                    avec un interlocuteur unique du premier croquis jusqu'à la réception du chantier.
+                </p>
+                <a href="apropos.html" class="link-arrow mt-8">Découvrir l'atelier <span aria-hidden="true">→</span></a>
             </div>
-
-            <div class="grid md:grid-cols-3 gap-8 mb-12">
-                <div class="group cursor-pointer">
-                    <div class="overflow-hidden rounded-xl">
-                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
-                             alt="Villa Moderne" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300">
-                    </div>
-                    <div class="pt-4">
-                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Villa Moderne</h3>
-                        <p class="text-gray-600">Architecture contemporaine avec piscine et jardin paysager</p>
-                    </div>
-                </div>
-
-                <div class="group cursor-pointer">
-                    <div class="overflow-hidden rounded-xl">
-                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
-                             alt="Loft Urbain" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300">
-                    </div>
-                    <div class="pt-4">
-                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Loft Urbain</h3>
-                        <p class="text-gray-600">Rénovation d'un ancien entrepôt en espace de vie moderne</p>
-                    </div>
-                </div>
-
-                <div class="group cursor-pointer">
-                    <div class="overflow-hidden rounded-xl">
-                        <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
-                             alt="Bureaux Design" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300">
-                    </div>
-                    <div class="pt-4">
-                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Bureaux Design</h3>
-                        <p class="text-gray-600">Espaces de travail collaboratifs et lumineux</p>
-                    </div>
+            <div class="relative lg:col-span-6 reveal reveal-delay-1">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80"
+                     alt="Espace de travail lumineux de l'atelier" loading="lazy" width="1200" height="800"
+                     class="aspect-[4/3] w-full rounded-2xl object-cover">
+                <div class="absolute -bottom-6 left-6 right-6 rounded-2xl bg-ink p-6 text-white shadow-xl sm:left-auto sm:w-72">
+                    <p class="font-display text-xl leading-snug">« Dessiner moins, mais dessiner juste. »</p>
+                    <p class="mt-3 text-xs uppercase tracking-[0.2em] text-brass-light">Notre principe</p>
                 </div>
             </div>
+        </div>
+    </section>
 
-            <div class="text-center">
-                <a href="projets.html" class="bg-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-700 transition">
-                    Voir tous nos projets
+    <!-- Services -->
+    <section class="section bg-stone">
+        <div class="container-site">
+            <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+                <div class="max-w-2xl reveal">
+                    <p class="eyebrow">Expertises</p>
+                    <h2 class="title-lg mt-5">Un atelier, toutes les échelles</h2>
+                </div>
+                <a href="services.html" class="link-arrow reveal">Tous nos services <span aria-hidden="true">→</span></a>
+            </div>
+
+            <div class="mt-14 grid gap-6 md:grid-cols-3">
+                <article class="card card-hover reveal">
+                    <div class="icon-tile"><i class="fas fa-drafting-compass" aria-hidden="true"></i></div>
+                    <h3 class="title-md mt-8">Conception</h3>
+                    <p class="mt-4 leading-relaxed text-ink-soft">Études de faisabilité, esquisses, plans et permis de construire : votre idée devient un projet solide.</p>
+                    <a href="services.html#conception" class="link-arrow mt-8">En savoir plus <span aria-hidden="true">→</span></a>
+                </article>
+                <article class="card card-hover reveal reveal-delay-1">
+                    <div class="icon-tile"><i class="fas fa-home" aria-hidden="true"></i></div>
+                    <h3 class="title-md mt-8">Résidentiel</h3>
+                    <p class="mt-4 leading-relaxed text-ink-soft">Maisons neuves, rénovations et extensions pensées pour votre façon de vivre, aujourd'hui et demain.</p>
+                    <a href="services.html#residentiel" class="link-arrow mt-8">En savoir plus <span aria-hidden="true">→</span></a>
+                </article>
+                <article class="card card-hover reveal reveal-delay-2">
+                    <div class="icon-tile"><i class="fas fa-building" aria-hidden="true"></i></div>
+                    <h3 class="title-md mt-8">Tertiaire &amp; commerces</h3>
+                    <p class="mt-4 leading-relaxed text-ink-soft">Bureaux, boutiques et restaurants qui servent votre activité et racontent votre marque.</p>
+                    <a href="services.html#tertiaire" class="link-arrow mt-8">En savoir plus <span aria-hidden="true">→</span></a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Réalisations -->
+    <section class="section">
+        <div class="container-site">
+            <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+                <div class="max-w-2xl reveal">
+                    <p class="eyebrow">Réalisations</p>
+                    <h2 class="title-lg mt-5">Projets récents</h2>
+                </div>
+                <a href="projets.html" class="link-arrow reveal">Tout le portfolio <span aria-hidden="true">→</span></a>
+            </div>
+
+            <div class="mt-14 grid gap-6 lg:grid-cols-12">
+                <a href="projets.html#villa-vincennes" class="group relative block overflow-hidden rounded-2xl lg:col-span-7 lg:row-span-2 reveal">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1400&q=80"
+                         alt="Villa contemporaine avec piscine" loading="lazy"
+                         class="aspect-[4/3] h-full w-full object-cover transition duration-700 group-hover:scale-105 lg:aspect-auto">
+                    <div class="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/10 to-transparent"></div>
+                    <div class="absolute inset-x-0 bottom-0 p-6 text-white md:p-8">
+                        <p class="text-xs uppercase tracking-[0.2em] text-brass-light">Résidentiel · 2023</p>
+                        <h3 class="title-md mt-2">Villa Vincennes</h3>
+                        <p class="mt-2 max-w-md text-white/75">Maison contemporaine de 250 m², piscine et jardin paysager.</p>
+                    </div>
+                </a>
+                <a href="projets.html#defense" class="group relative block overflow-hidden rounded-2xl lg:col-span-5 reveal reveal-delay-1">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80"
+                         alt="Immeuble de bureaux vitré" loading="lazy"
+                         class="aspect-[16/10] w-full object-cover transition duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/10 to-transparent"></div>
+                    <div class="absolute inset-x-0 bottom-0 p-6 text-white">
+                        <p class="text-xs uppercase tracking-[0.2em] text-brass-light">Tertiaire · 2022</p>
+                        <h3 class="title-md mt-2">Centre d'affaires La Défense</h3>
+                    </div>
+                </a>
+                <a href="projets.html#haussmann" class="group relative block overflow-hidden rounded-2xl lg:col-span-5 reveal reveal-delay-2">
+                    <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1000&q=80"
+                         alt="Séjour d'un appartement haussmannien rénové" loading="lazy"
+                         class="aspect-[16/10] w-full object-cover transition duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/10 to-transparent"></div>
+                    <div class="absolute inset-x-0 bottom-0 p-6 text-white">
+                        <p class="text-xs uppercase tracking-[0.2em] text-brass-light">Rénovation · 2023</p>
+                        <h3 class="title-md mt-2">Appartement haussmannien</h3>
+                    </div>
                 </a>
             </div>
         </div>
     </section>
 
-    <!-- CTA Section -->
-    <section class="py-20 bg-blue-600 fade-in">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">
-                Prêt à concrétiser votre projet ?
-            </h2>
-            <p class="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
-                Discutons de vos idées et transformons-les en réalité architecturale exceptionnelle
-            </p>
-            <a href="contact.html" class="bg-white text-blue-600 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition text-lg">
-                Contactez-nous
-            </a>
+    <!-- Processus -->
+    <section class="section bg-ink text-white">
+        <div class="container-site">
+            <div class="max-w-2xl reveal">
+                <p class="eyebrow eyebrow-light">Méthode</p>
+                <h2 class="title-lg mt-5">Quatre temps, un seul interlocuteur</h2>
+            </div>
+            <ol class="mt-16 grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+                <li class="border-t border-white/15 pt-6 reveal">
+                    <span class="font-display text-5xl text-brass-light">01</span>
+                    <h3 class="mt-4 text-lg font-semibold">Écouter</h3>
+                    <p class="mt-3 leading-relaxed text-white/70">Première rencontre gratuite : vos besoins, votre budget, votre calendrier, le terrain.</p>
+                </li>
+                <li class="border-t border-white/15 pt-6 reveal reveal-delay-1">
+                    <span class="font-display text-5xl text-brass-light">02</span>
+                    <h3 class="mt-4 text-lg font-semibold">Concevoir</h3>
+                    <p class="mt-3 leading-relaxed text-white/70">Esquisses, plans et rendus 3D jusqu'à ce que le projet vous ressemble.</p>
+                </li>
+                <li class="border-t border-white/15 pt-6 reveal reveal-delay-2">
+                    <span class="font-display text-5xl text-brass-light">03</span>
+                    <h3 class="mt-4 text-lg font-semibold">Autoriser</h3>
+                    <p class="mt-3 leading-relaxed text-white/70">Dossier de permis de construire ou déclaration préalable, suivi avec la mairie.</p>
+                </li>
+                <li class="border-t border-white/15 pt-6 reveal reveal-delay-3">
+                    <span class="font-display text-5xl text-brass-light">04</span>
+                    <h3 class="mt-4 text-lg font-semibold">Construire</h3>
+                    <p class="mt-3 leading-relaxed text-white/70">Consultation des entreprises, direction de chantier, réception et remise des clés.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- Témoignage -->
+    <section class="section">
+        <figure class="container-site max-w-4xl text-center reveal">
+            <span class="font-display text-7xl leading-none text-brass" aria-hidden="true">“</span>
+            <blockquote class="font-display text-2xl leading-snug md:text-4xl">
+                L'équipe a su transformer une contrainte de terrain en atout. La maison est baignée de lumière
+                et le chantier a été tenu dans les délais.
+            </blockquote>
+            <figcaption class="mt-8 text-sm text-mute">
+                <span class="font-semibold text-ink">Claire &amp; Julien R.</span> — Maison individuelle, Vincennes
+            </figcaption>
+        </figure>
+    </section>
+
+    <!-- Appel à l'action -->
+    <section class="pb-20 md:pb-28">
+        <div class="container-site">
+            <div class="relative isolate overflow-hidden rounded-3xl bg-stone px-6 py-16 text-center md:px-16 md:py-20 reveal">
+                <p class="eyebrow justify-center">Votre projet</p>
+                <h2 class="title-lg mx-auto mt-5 max-w-3xl">Parlons de votre projet autour d'un premier rendez-vous offert</h2>
+                <p class="lead mx-auto mt-6 max-w-2xl">30 minutes pour comprendre vos envies, vérifier la faisabilité et vous donner un premier cadrage.</p>
+                <div class="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
+                    <a href="contact.html" class="btn-primary">Prendre rendez-vous</a>
+                    <a href="tel:+33123456789" class="btn-outline">+33 1 23 45 67 89</a>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -257,7 +342,6 @@
         </div>
     </footer>
 
-    <!-- JavaScript -->
-    <script src="js/main.js"></script>
+    <script src="js/main.js" defer></script>
 </body>
 </html>
