@@ -120,6 +120,32 @@
                     Depuis 2015, notre équipe d'architectes accompagne particuliers, entreprises et collectivités,
                     avec un interlocuteur unique du premier croquis jusqu'à la réception du chantier.
                 </p>
+                <div class="mt-8" data-etapes>
+                    <div class="flex flex-wrap items-center gap-4">
+                        <button type="button" class="etape-btn" aria-expanded="false" aria-controls="etapes-architecture" data-etape-btn>Architecture</button>
+                        <button type="button" class="etape-btn" aria-expanded="false" aria-controls="etapes-synthese" data-etape-btn>Synthèse</button>
+                    </div>
+                    <div id="etapes-architecture" class="etape-panneau" role="region" aria-label="Les étapes de l'architecture" data-etape-panneau>
+                        <ol class="etapes-liste">
+                            <li><p class="etape-titre">Relevé</p></li>
+                            <li><p class="etape-titre">Faisabilité</p></li>
+                            <li>
+                                <p class="etape-titre">Développement du projet</p>
+                                <ul class="etapes-sous">
+                                    <li>Conception</li>
+                                    <li>Démarches administratives</li>
+                                </ul>
+                            </li>
+                            <li><p class="etape-titre">Suivi de chantier</p></li>
+                        </ol>
+                    </div>
+                    <div id="etapes-synthese" class="etape-panneau" role="region" aria-label="Les volets de la synthèse" data-etape-panneau>
+                        <ol class="etapes-liste">
+                            <li><p class="etape-titre">Synthèse architecturale</p></li>
+                            <li><p class="etape-titre">Synthèse technique</p></li>
+                        </ol>
+                    </div>
+                </div>
                 <a href="apropos.html" class="link-arrow mt-8">Découvrir l'atelier <span aria-hidden="true">→</span></a>
             </div>
             <div class="relative lg:col-span-6 reveal reveal-delay-1">
