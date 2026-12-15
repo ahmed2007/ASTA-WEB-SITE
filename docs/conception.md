@@ -78,7 +78,7 @@ Cahier des charges complet : doc « Cahier des charges – Site vitrine Asta (re
 - Données réelles et photos : plus tard, via l'agent RAG construit avec ChatGPT sur le dossier d'affaires (accord du fondateur requis).
 
 - [x] **A12** — En-tête blanc et vert sur les six pages.
-- [ ] **A13** — Hero : retrait de « Consultation gratuite » et des statistiques ; chiffres retirés partout ; « offert » retiré.
+- [x] **A13** — Hero : retrait de « Consultation gratuite » et des statistiques ; chiffres retirés partout ; « offert » retiré.
 - [ ] **A14** — Boutons Architecture / Synthèse et leurs étapes.
 - [ ] **A15** — Projets par type (Tertiaire, Résidentiel, Réhabilitation, Équipement public) avec missions réalisées.
 - [ ] **A16** — Section Valeurs ; témoignage d'exemple retiré.
