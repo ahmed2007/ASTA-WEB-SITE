@@ -6,6 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initEnTete();
   initMenuMobile();
   initApparitions();
+  initEtapes();
   initFormulaireContact();
   document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
 });
@@ -56,6 +57,20 @@ function initApparitions() {
     });
   }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
   blocs.forEach((el) => obs.observe(el));
+}
+
+// Boutons Architecture / Synthèse : un seul panneau ouvert à la fois, un second clic le referme
+function initEtapes() {
+  document.querySelectorAll('[data-etapes]').forEach((bloc) => {
+    const boutons = [...bloc.querySelectorAll('[data-etape-btn]')];
+    const afficher = (actif) => boutons.forEach((b) => {
+      const ouvert = b === actif;
+      b.setAttribute('aria-expanded', String(ouvert));
+      document.getElementById(b.getAttribute('aria-controls')).hidden = !ouvert;
+    });
+    afficher(null);
+    boutons.forEach((b) => b.addEventListener('click', () => afficher(b.getAttribute('aria-expanded') === 'true' ? null : b)));
+  });
 }
 
 // Formulaire de contact : validation accessible, puis envoi.

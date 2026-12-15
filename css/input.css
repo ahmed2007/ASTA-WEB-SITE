@@ -74,6 +74,28 @@
     @apply flex h-14 w-14 items-center justify-center rounded-xl bg-stone text-xl text-brass-dark;
   }
 
+  /* Boutons Architecture / Synthèse (accueil) : le bouton ouvert grandit un peu */
+  .etape-btn {
+    @apply inline-flex origin-left items-center gap-3 rounded-full border border-ink/20 bg-white px-7 py-3.5 text-sm font-semibold
+      tracking-wide text-ink transition duration-300 hover:border-ink;
+  }
+  .etape-btn::after { content: "+"; @apply font-display text-xl leading-none text-brass transition-transform duration-300; }
+  .etape-btn[aria-expanded="true"] { @apply scale-110 border-ink bg-ink text-white; }
+  .etape-btn[aria-expanded="true"]::after { transform: rotate(45deg); @apply text-brass-light; }
+  .no-js .etape-btn { display: none; }
+  .etape-panneau { @apply mt-6; }
+  .etape-panneau:not([hidden]) { animation: panneau-in .4s var(--ease-out-soft); }
+  .etapes-liste { counter-reset: etape; display: grid; gap: .75rem; }
+  .etapes-liste > li {
+    counter-increment: etape; @apply relative rounded-xl border border-line bg-white py-4 pr-5 pl-16;
+  }
+  .etapes-liste > li::before {
+    content: counter(etape, decimal-leading-zero); @apply absolute top-4 left-5 font-display text-xl leading-none text-brass;
+  }
+  .etape-titre { @apply font-semibold text-ink; }
+  .etapes-sous { @apply mt-2 text-sm text-ink-soft; display: grid; gap: .25rem; }
+  .etapes-sous li::before { content: "—"; @apply mr-2 text-brass; }
+
   /* Navigation */
   .nav-link {
     @apply relative py-2 text-sm font-medium text-ink-soft transition hover:text-ink;
@@ -167,5 +189,6 @@
 /* Modale projet */
 dialog.project-dialog::backdrop { background: rgb(26 28 26 / .7); backdrop-filter: blur(4px); }
 dialog.project-dialog[open] { animation: dialog-in .35s var(--ease-out-soft); }
+@keyframes panneau-in { from { opacity: 0; transform: translateY(-8px); } }
 @keyframes dialog-in { from { opacity: 0; transform: translateY(16px) scale(.98); } }
 body:has(dialog[open]) { overflow: hidden; }
