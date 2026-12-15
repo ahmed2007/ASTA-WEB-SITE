@@ -26,14 +26,10 @@
     <a href="#contenu" class="skip-link">Aller au contenu</a>
 
     <!-- En-tête (identique sur toutes les pages) -->
-    <header class="site-header is-top" data-header>
-        <div class="container-site flex h-20 items-center justify-between gap-6">
-            <a href="index.html" class="flex items-center gap-3" aria-label="ASTA — retour à l'accueil">
-                <img src="img/logo.jpeg" alt="" width="48" height="48" class="logo h-12 w-12 rounded-md object-cover">
-                <span class="leading-none">
-                    <span class="block font-display text-2xl tracking-wide">ASTA</span>
-                    <span class="mt-1 block text-[10px] font-semibold uppercase tracking-[0.22em] opacity-70">Architecture &amp; Synthèse</span>
-                </span>
+    <header class="site-header" data-header>
+        <div class="container-site flex h-24 items-center justify-between gap-6">
+            <a href="index.html" class="flex items-center" aria-label="ASTA — Atelier d'Architecture et de Synthèse, retour à l'accueil">
+                <img src="img/logo.png" alt="" width="67" height="80" class="logo h-20 w-auto">
             </a>
 
             <nav aria-label="Navigation principale" class="hidden md:block">
@@ -56,13 +52,13 @@
         <nav id="menu-mobile" class="border-t border-line bg-paper md:hidden" aria-label="Navigation mobile" hidden>
             <div class="container-site pb-8 pt-2">
                 <ul>
-                    <li><a href="index.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-brass">Accueil</a></li>
-                    <li><a href="services.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-brass">Services</a></li>
-                    <li><a href="projets.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-brass" aria-current="page">Projets</a></li>
-                    <li><a href="apropos.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-brass">L'atelier</a></li>
-                    <li><a href="contact.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-brass">Contact</a></li>
+                    <li><a href="index.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-asta">Accueil</a></li>
+                    <li><a href="services.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-asta">Services</a></li>
+                    <li><a href="projets.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-asta" aria-current="page">Projets</a></li>
+                    <li><a href="apropos.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-asta">L'atelier</a></li>
+                    <li><a href="contact.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-asta">Contact</a></li>
                 </ul>
-                <a href="contact.html" class="btn-primary mt-8 w-full">Prendre rendez-vous</a>
+                <a href="contact.html" class="btn-asta mt-8 w-full">Prendre rendez-vous</a>
             </div>
         </nav>
     </header>
@@ -88,11 +84,11 @@
     <section class="section">
         <div class="container-site">
             <div class="flex flex-col gap-6 border-b border-line pb-8 lg:flex-row lg:items-center lg:justify-between">
-                <div class="flex flex-wrap gap-3" role="group" aria-label="Filtrer les projets par catégorie">
+                <div class="flex flex-wrap gap-3" role="group" aria-label="Filtrer les projets par type">
                     <button type="button" class="chip" data-filtre="tous" aria-pressed="true">Tous</button>
+                    <button type="button" class="chip" data-filtre="tertiaire" aria-pressed="false">Tertiaire</button>
                     <button type="button" class="chip" data-filtre="residentiel" aria-pressed="false">Résidentiel</button>
-                    <button type="button" class="chip" data-filtre="commercial" aria-pressed="false">Tertiaire &amp; commerces</button>
-                    <button type="button" class="chip" data-filtre="renovation" aria-pressed="false">Rénovation</button>
+                    <button type="button" class="chip" data-filtre="rehabilitation" aria-pressed="false">Réhabilitation</button>
                     <button type="button" class="chip" data-filtre="public" aria-pressed="false">Équipement public</button>
                 </div>
                 <p class="text-sm text-mute" aria-live="polite" data-projets-compteur></p>
@@ -124,6 +120,8 @@
                     <div><dt class="text-mute">Année</dt><dd class="mt-1 font-semibold" data-d-annee></dd></div>
                     <div><dt class="text-mute">Surface</dt><dd class="mt-1 font-semibold" data-d-surface></dd></div>
                 </dl>
+                <h3 class="mt-8 text-sm font-semibold uppercase tracking-[0.2em]">Missions réalisées</h3>
+                <ul class="mt-4 space-y-3 text-ink-soft" data-d-missions></ul>
                 <h3 class="mt-8 text-sm font-semibold uppercase tracking-[0.2em]">Points clés</h3>
                 <ul class="mt-4 space-y-3 text-ink-soft" data-d-points></ul>
             </div>
@@ -145,7 +143,7 @@
                 <h2 class="title-lg mt-5">Votre projet sera notre prochaine réalisation</h2>
             </div>
             <div class="reveal reveal-delay-1 lg:justify-self-end">
-                <p class="max-w-md text-lg leading-relaxed text-white/75">Racontez-nous votre idée : nous vous proposons un premier rendez-vous gratuit pour en vérifier la faisabilité.</p>
+                <p class="max-w-md text-lg leading-relaxed text-white/75">Racontez-nous votre idée : nous vous proposons un premier rendez-vous pour en vérifier la faisabilité.</p>
                 <div class="mt-8 flex flex-col gap-4 sm:flex-row">
                     <a href="contact.html" class="btn-light">Nous contacter</a>
                     <a href="services.html" class="btn-outline-light">Nos services</a>
@@ -187,12 +185,12 @@
                 </div>
 
                 <div class="lg:col-span-2">
-                    <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-white">Expertises</h2>
+                    <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-white">Projets</h2>
                     <ul class="mt-5 space-y-3 text-sm">
-                        <li><a href="services.html#conception" class="transition hover:text-white">Conception</a></li>
-                        <li><a href="services.html#residentiel" class="transition hover:text-white">Résidentiel</a></li>
-                        <li><a href="services.html#tertiaire" class="transition hover:text-white">Tertiaire &amp; commerces</a></li>
-                        <li><a href="services.html#durable" class="transition hover:text-white">Architecture durable</a></li>
+                        <li><a href="projets.html?type=tertiaire" class="transition hover:text-white">Tertiaire</a></li>
+                        <li><a href="projets.html?type=residentiel" class="transition hover:text-white">Résidentiel</a></li>
+                        <li><a href="projets.html?type=rehabilitation" class="transition hover:text-white">Réhabilitation</a></li>
+                        <li><a href="projets.html?type=public" class="transition hover:text-white">Équipement public</a></li>
                     </ul>
                 </div>
 

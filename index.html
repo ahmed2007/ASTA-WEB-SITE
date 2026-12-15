@@ -5,7 +5,7 @@
     <script>document.documentElement.classList.replace('no-js', 'js');</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ASTA — Atelier d'Architecture et de Synthèse · Paris</title>
-    <meta name="description" content="ASTA, atelier d'architecture à Paris : maisons, rénovations, bureaux et équipements publics. De l'esquisse à la remise des clés. Première consultation gratuite.">
+    <meta name="description" content="ASTA, atelier d'architecture à Paris : maisons, rénovations, bureaux et équipements publics. De l'esquisse à la remise des clés.">
     <link rel="canonical" href="https://asta-architecture.fr/">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="fr_FR">
@@ -42,14 +42,10 @@
     <a href="#contenu" class="skip-link">Aller au contenu</a>
 
     <!-- En-tête (identique sur toutes les pages) -->
-    <header class="site-header is-top" data-header>
-        <div class="container-site flex h-20 items-center justify-between gap-6">
-            <a href="index.html" class="flex items-center gap-3" aria-label="ASTA — retour à l'accueil">
-                <img src="img/logo.jpeg" alt="" width="48" height="48" class="logo h-12 w-12 rounded-md object-cover">
-                <span class="leading-none">
-                    <span class="block font-display text-2xl tracking-wide">ASTA</span>
-                    <span class="mt-1 block text-[10px] font-semibold uppercase tracking-[0.22em] opacity-70">Architecture &amp; Synthèse</span>
-                </span>
+    <header class="site-header" data-header>
+        <div class="container-site flex h-24 items-center justify-between gap-6">
+            <a href="index.html" class="flex items-center" aria-label="ASTA — Atelier d'Architecture et de Synthèse, retour à l'accueil">
+                <img src="img/logo.png" alt="" width="67" height="80" class="logo h-20 w-auto">
             </a>
 
             <nav aria-label="Navigation principale" class="hidden md:block">
@@ -72,13 +68,13 @@
         <nav id="menu-mobile" class="border-t border-line bg-paper md:hidden" aria-label="Navigation mobile" hidden>
             <div class="container-site pb-8 pt-2">
                 <ul>
-                    <li><a href="index.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-brass" aria-current="page">Accueil</a></li>
-                    <li><a href="services.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-brass">Services</a></li>
-                    <li><a href="projets.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-brass">Projets</a></li>
-                    <li><a href="apropos.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-brass">L'atelier</a></li>
-                    <li><a href="contact.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-brass">Contact</a></li>
+                    <li><a href="index.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-asta" aria-current="page">Accueil</a></li>
+                    <li><a href="services.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-asta">Services</a></li>
+                    <li><a href="projets.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-asta">Projets</a></li>
+                    <li><a href="apropos.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-asta">L'atelier</a></li>
+                    <li><a href="contact.html" class="block border-b border-line py-4 font-display text-2xl text-ink aria-[current=page]:text-asta">Contact</a></li>
                 </ul>
-                <a href="contact.html" class="btn-primary mt-8 w-full">Prendre rendez-vous</a>
+                <a href="contact.html" class="btn-asta mt-8 w-full">Prendre rendez-vous</a>
             </div>
         </nav>
     </header>
@@ -104,28 +100,9 @@
                 </p>
                 <div class="mt-10 flex flex-col gap-4 sm:flex-row reveal reveal-delay-3">
                     <a href="projets.html" class="btn-light">Voir nos réalisations <span aria-hidden="true">→</span></a>
-                    <a href="contact.html" class="btn-outline-light">Consultation gratuite</a>
                 </div>
             </div>
 
-            <dl class="mt-16 grid grid-cols-2 gap-y-8 border-t border-white/15 pt-8 md:mt-24 md:grid-cols-4">
-                <div>
-                    <dt class="text-xs uppercase tracking-[0.2em] text-white/60">Projets livrés</dt>
-                    <dd class="mt-2 font-display text-4xl"><span data-count="150" data-suffix="+">150+</span></dd>
-                </div>
-                <div>
-                    <dt class="text-xs uppercase tracking-[0.2em] text-white/60">Années d'expérience</dt>
-                    <dd class="mt-2 font-display text-4xl"><span data-count="10" data-suffix="+">10+</span></dd>
-                </div>
-                <div>
-                    <dt class="text-xs uppercase tracking-[0.2em] text-white/60">Clients satisfaits</dt>
-                    <dd class="mt-2 font-display text-4xl"><span data-count="95" data-suffix="%">95%</span></dd>
-                </div>
-                <div>
-                    <dt class="text-xs uppercase tracking-[0.2em] text-white/60">Prix d'architecture</dt>
-                    <dd class="mt-2 font-display text-4xl"><span data-count="12">12</span></dd>
-                </div>
-            </dl>
         </div>
     </section>
 
@@ -143,6 +120,32 @@
                     Depuis 2015, notre équipe d'architectes accompagne particuliers, entreprises et collectivités,
                     avec un interlocuteur unique du premier croquis jusqu'à la réception du chantier.
                 </p>
+                <div class="mt-8" data-etapes>
+                    <div class="flex flex-wrap items-center gap-4">
+                        <button type="button" class="etape-btn" aria-expanded="false" aria-controls="etapes-architecture" data-etape-btn>Architecture</button>
+                        <button type="button" class="etape-btn" aria-expanded="false" aria-controls="etapes-synthese" data-etape-btn>Synthèse</button>
+                    </div>
+                    <div id="etapes-architecture" class="etape-panneau" role="region" aria-label="Les étapes de l'architecture" data-etape-panneau>
+                        <ol class="etapes-liste">
+                            <li><p class="etape-titre">Relevé</p></li>
+                            <li><p class="etape-titre">Faisabilité</p></li>
+                            <li>
+                                <p class="etape-titre">Développement du projet</p>
+                                <ul class="etapes-sous">
+                                    <li>Conception</li>
+                                    <li>Démarches administratives</li>
+                                </ul>
+                            </li>
+                            <li><p class="etape-titre">Suivi de chantier</p></li>
+                        </ol>
+                    </div>
+                    <div id="etapes-synthese" class="etape-panneau" role="region" aria-label="Les volets de la synthèse" data-etape-panneau>
+                        <ol class="etapes-liste">
+                            <li><p class="etape-titre">Synthèse architecturale</p></li>
+                            <li><p class="etape-titre">Synthèse technique</p></li>
+                        </ol>
+                    </div>
+                </div>
                 <a href="apropos.html" class="link-arrow mt-8">Découvrir l'atelier <span aria-hidden="true">→</span></a>
             </div>
             <div class="relative lg:col-span-6 reveal reveal-delay-1">
@@ -157,35 +160,41 @@
         </div>
     </section>
 
-    <!-- Services -->
+    <!-- Projets par type -->
     <section class="section bg-stone">
         <div class="container-site">
             <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
                 <div class="max-w-2xl reveal">
-                    <p class="eyebrow">Expertises</p>
-                    <h2 class="title-lg mt-5">Un atelier, toutes les échelles</h2>
+                    <p class="eyebrow">Projets</p>
+                    <h2 class="title-lg mt-5">Nos projets, type par type</h2>
                 </div>
-                <a href="services.html" class="link-arrow reveal">Tous nos services <span aria-hidden="true">→</span></a>
+                <a href="projets.html" class="link-arrow reveal">Tous nos projets <span aria-hidden="true">→</span></a>
             </div>
 
-            <div class="mt-14 grid gap-6 md:grid-cols-3">
+            <div class="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
                 <article class="card card-hover reveal">
-                    <div class="icon-tile"><i class="fas fa-drafting-compass" aria-hidden="true"></i></div>
-                    <h3 class="title-md mt-8">Conception</h3>
-                    <p class="mt-4 leading-relaxed text-ink-soft">Études de faisabilité, esquisses, plans et permis de construire : votre idée devient un projet solide.</p>
-                    <a href="services.html#conception" class="link-arrow mt-8">En savoir plus <span aria-hidden="true">→</span></a>
+                    <div class="icon-tile"><i class="fas fa-building" aria-hidden="true"></i></div>
+                    <h3 class="title-md mt-8">Tertiaire</h3>
+                    <p class="mt-4 leading-relaxed text-ink-soft">Bureaux, boutiques et restaurants qui servent votre activité et racontent votre marque.</p>
+                    <a href="projets.html?type=tertiaire" class="link-arrow mt-8">Voir les projets <span class="sr-only">tertiaires</span><span aria-hidden="true">→</span></a>
                 </article>
                 <article class="card card-hover reveal reveal-delay-1">
                     <div class="icon-tile"><i class="fas fa-home" aria-hidden="true"></i></div>
                     <h3 class="title-md mt-8">Résidentiel</h3>
-                    <p class="mt-4 leading-relaxed text-ink-soft">Maisons neuves, rénovations et extensions pensées pour votre façon de vivre, aujourd'hui et demain.</p>
-                    <a href="services.html#residentiel" class="link-arrow mt-8">En savoir plus <span aria-hidden="true">→</span></a>
+                    <p class="mt-4 leading-relaxed text-ink-soft">Maisons neuves, extensions et logements pensés pour votre façon de vivre, aujourd'hui et demain.</p>
+                    <a href="projets.html?type=residentiel" class="link-arrow mt-8">Voir les projets <span class="sr-only">résidentiels</span><span aria-hidden="true">→</span></a>
                 </article>
                 <article class="card card-hover reveal reveal-delay-2">
-                    <div class="icon-tile"><i class="fas fa-building" aria-hidden="true"></i></div>
-                    <h3 class="title-md mt-8">Tertiaire &amp; commerces</h3>
-                    <p class="mt-4 leading-relaxed text-ink-soft">Bureaux, boutiques et restaurants qui servent votre activité et racontent votre marque.</p>
-                    <a href="services.html#tertiaire" class="link-arrow mt-8">En savoir plus <span aria-hidden="true">→</span></a>
+                    <div class="icon-tile"><i class="fas fa-hammer" aria-hidden="true"></i></div>
+                    <h3 class="title-md mt-8">Réhabilitation</h3>
+                    <p class="mt-4 leading-relaxed text-ink-soft">Rénovation et transformation de bâtiments existants pour leur donner une nouvelle vie.</p>
+                    <a href="projets.html?type=rehabilitation" class="link-arrow mt-8">Voir les projets <span class="sr-only">de réhabilitation</span><span aria-hidden="true">→</span></a>
+                </article>
+                <article class="card card-hover reveal reveal-delay-3">
+                    <div class="icon-tile"><i class="fas fa-landmark" aria-hidden="true"></i></div>
+                    <h3 class="title-md mt-8">Équipement public</h3>
+                    <p class="mt-4 leading-relaxed text-ink-soft">Équipements au service des collectivités et lieux qui accueillent le public.</p>
+                    <a href="projets.html?type=public" class="link-arrow mt-8">Voir les projets <span class="sr-only">d'équipements publics</span><span aria-hidden="true">→</span></a>
                 </article>
             </div>
         </div>
@@ -230,7 +239,7 @@
                          class="aspect-[16/10] w-full object-cover transition duration-700 group-hover:scale-105">
                     <div class="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/10 to-transparent"></div>
                     <div class="absolute inset-x-0 bottom-0 p-6 text-white">
-                        <p class="text-xs uppercase tracking-[0.2em] text-brass-light">Rénovation · 2023</p>
+                        <p class="text-xs uppercase tracking-[0.2em] text-brass-light">Réhabilitation · 2023</p>
                         <h3 class="title-md mt-2">Appartement haussmannien</h3>
                     </div>
                 </a>
@@ -249,7 +258,7 @@
                 <li class="border-t border-white/15 pt-6 reveal">
                     <span class="font-display text-5xl text-brass-light">01</span>
                     <h3 class="mt-4 text-lg font-semibold">Écouter</h3>
-                    <p class="mt-3 leading-relaxed text-white/70">Première rencontre gratuite : vos besoins, votre budget, votre calendrier, le terrain.</p>
+                    <p class="mt-3 leading-relaxed text-white/70">Première rencontre : vos besoins, votre budget, votre calendrier, le terrain.</p>
                 </li>
                 <li class="border-t border-white/15 pt-6 reveal reveal-delay-1">
                     <span class="font-display text-5xl text-brass-light">02</span>
@@ -270,18 +279,46 @@
         </div>
     </section>
 
-    <!-- Témoignage -->
+    <!-- Valeurs -->
     <section class="section">
-        <figure class="container-site max-w-4xl text-center reveal">
-            <span class="font-display text-7xl leading-none text-brass" aria-hidden="true">“</span>
-            <blockquote class="font-display text-2xl leading-snug md:text-4xl">
-                L'équipe a su transformer une contrainte de terrain en atout. La maison est baignée de lumière
-                et le chantier a été tenu dans les délais.
-            </blockquote>
-            <figcaption class="mt-8 text-sm text-mute">
-                <span class="font-semibold text-ink">Claire &amp; Julien R.</span> — Maison individuelle, Vincennes
-            </figcaption>
-        </figure>
+        <div class="container-site">
+            <div class="max-w-2xl reveal">
+                <p class="eyebrow">Nos valeurs</p>
+                <h2 class="title-lg mt-5">Ce qui guide chaque projet</h2>
+            </div>
+            <div class="mt-14 grid gap-x-10 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
+                <div class="border-t border-line pt-6 reveal ">
+                    <div class="icon-tile"><i class="fas fa-ear-listen" aria-hidden="true"></i></div>
+                    <h3 class="mt-6 text-lg font-semibold">Écoute</h3>
+                    <p class="mt-3 leading-relaxed text-ink-soft">Nous partons de vos usages, de votre budget et de vos contraintes avant de tracer le premier trait.</p>
+                </div>
+                <div class="border-t border-line pt-6 reveal reveal-delay-1">
+                    <div class="icon-tile"><i class="fas fa-handshake" aria-hidden="true"></i></div>
+                    <h3 class="mt-6 text-lg font-semibold">Sincérité</h3>
+                    <p class="mt-3 leading-relaxed text-ink-soft">Un avis franc sur la faisabilité, y compris quand il faut dire non.</p>
+                </div>
+                <div class="border-t border-line pt-6 reveal reveal-delay-2">
+                    <div class="icon-tile"><i class="fas fa-ruler-combined" aria-hidden="true"></i></div>
+                    <h3 class="mt-6 text-lg font-semibold">Rigueur</h3>
+                    <p class="mt-3 leading-relaxed text-ink-soft">Règles d'urbanisme, délais et budget tenus de l'étude au chantier.</p>
+                </div>
+                <div class="border-t border-line pt-6 reveal ">
+                    <div class="icon-tile"><i class="fas fa-award" aria-hidden="true"></i></div>
+                    <h3 class="mt-6 text-lg font-semibold">Exigence</h3>
+                    <p class="mt-3 leading-relaxed text-ink-soft">Un dessin juste et une réalisation soignée jusqu'à la réception.</p>
+                </div>
+                <div class="border-t border-line pt-6 reveal reveal-delay-1">
+                    <div class="icon-tile"><i class="fas fa-eye" aria-hidden="true"></i></div>
+                    <h3 class="mt-6 text-lg font-semibold">Transparence</h3>
+                    <p class="mt-3 leading-relaxed text-ink-soft">Chaque étape expliquée, un seul interlocuteur du début à la fin.</p>
+                </div>
+                <div class="border-t border-line pt-6 reveal reveal-delay-2">
+                    <div class="icon-tile"><i class="fas fa-users" aria-hidden="true"></i></div>
+                    <h3 class="mt-6 text-lg font-semibold">Proximité</h3>
+                    <p class="mt-3 leading-relaxed text-ink-soft">Un atelier à taille humaine, disponible et à l'écoute dans la durée.</p>
+                </div>
+            </div>
+        </div>
     </section>
 
     <!-- Appel à l'action -->
@@ -289,7 +326,7 @@
         <div class="container-site">
             <div class="relative isolate overflow-hidden rounded-3xl bg-stone px-6 py-16 text-center md:px-16 md:py-20 reveal">
                 <p class="eyebrow justify-center">Votre projet</p>
-                <h2 class="title-lg mx-auto mt-5 max-w-3xl">Parlons de votre projet autour d'un premier rendez-vous offert</h2>
+                <h2 class="title-lg mx-auto mt-5 max-w-3xl">Parlons de votre projet autour d'un premier rendez-vous</h2>
                 <p class="lead mx-auto mt-6 max-w-2xl">30 minutes pour comprendre vos envies, vérifier la faisabilité et vous donner un premier cadrage.</p>
                 <div class="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
                     <a href="contact.html" class="btn-primary">Prendre rendez-vous</a>
@@ -332,12 +369,12 @@
                 </div>
 
                 <div class="lg:col-span-2">
-                    <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-white">Expertises</h2>
+                    <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-white">Projets</h2>
                     <ul class="mt-5 space-y-3 text-sm">
-                        <li><a href="services.html#conception" class="transition hover:text-white">Conception</a></li>
-                        <li><a href="services.html#residentiel" class="transition hover:text-white">Résidentiel</a></li>
-                        <li><a href="services.html#tertiaire" class="transition hover:text-white">Tertiaire &amp; commerces</a></li>
-                        <li><a href="services.html#durable" class="transition hover:text-white">Architecture durable</a></li>
+                        <li><a href="projets.html?type=tertiaire" class="transition hover:text-white">Tertiaire</a></li>
+                        <li><a href="projets.html?type=residentiel" class="transition hover:text-white">Résidentiel</a></li>
+                        <li><a href="projets.html?type=rehabilitation" class="transition hover:text-white">Réhabilitation</a></li>
+                        <li><a href="projets.html?type=public" class="transition hover:text-white">Équipement public</a></li>
                     </ul>
                 </div>
 

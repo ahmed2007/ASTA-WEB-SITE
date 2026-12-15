@@ -6,22 +6,18 @@ document.addEventListener('DOMContentLoaded', () => {
   initEnTete();
   initMenuMobile();
   initApparitions();
-  initCompteurs();
+  initEtapes();
   initFormulaireContact();
   document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
 });
 
-// En-tête : transparent au-dessus du hero, opaque dès qu'on défile
+// En-tête : blanc en permanence ; une ombre légère apparaît dès qu'on défile
 function initEnTete() {
   const entete = document.querySelector('[data-header]');
   if (!entete) return;
-  const maj = () => {
-    const menuOuvert = entete.querySelector('[data-menu-toggle]')?.getAttribute('aria-expanded') === 'true';
-    entete.classList.toggle('is-top', window.scrollY < 40 && !menuOuvert);
-  };
+  const maj = () => entete.classList.toggle('is-scrolled', window.scrollY > 8);
   maj();
   window.addEventListener('scroll', maj, { passive: true });
-  entete.addEventListener('menu:change', maj);
 }
 
 // Menu mobile accessible : aria-expanded, Échap, fermeture au clic sur un lien ou au passage en desktop
@@ -63,26 +59,18 @@ function initApparitions() {
   blocs.forEach((el) => obs.observe(el));
 }
 
-// Compteurs animés : <span data-count="150" data-suffix="+">150+</span>
-function initCompteurs() {
-  const compteurs = document.querySelectorAll('[data-count]');
-  if (!compteurs.length || reduitMouvement || !('IntersectionObserver' in window)) return;
-  const animer = (el) => {
-    const cible = Number(el.dataset.count);
-    const suffixe = el.dataset.suffix || '';
-    const debut = performance.now();
-    const duree = 1600;
-    const pas = (t) => {
-      const p = Math.min((t - debut) / duree, 1);
-      el.textContent = Math.round(cible * (1 - Math.pow(1 - p, 3))) + suffixe;
-      if (p < 1) requestAnimationFrame(pas);
-    };
-    requestAnimationFrame(pas);
-  };
-  const obs = new IntersectionObserver((entrees) => {
-    entrees.forEach((e) => { if (e.isIntersecting) { animer(e.target); obs.unobserve(e.target); } });
-  }, { threshold: 0.6 });
-  compteurs.forEach((el) => obs.observe(el));
+// Boutons Architecture / Synthèse : un seul panneau ouvert à la fois, un second clic le referme
+function initEtapes() {
+  document.querySelectorAll('[data-etapes]').forEach((bloc) => {
+    const boutons = [...bloc.querySelectorAll('[data-etape-btn]')];
+    const afficher = (actif) => boutons.forEach((b) => {
+      const ouvert = b === actif;
+      b.setAttribute('aria-expanded', String(ouvert));
+      document.getElementById(b.getAttribute('aria-controls')).hidden = !ouvert;
+    });
+    afficher(null);
+    boutons.forEach((b) => b.addEventListener('click', () => afficher(b.getAttribute('aria-expanded') === 'true' ? null : b)));
+  });
 }
 
 // Formulaire de contact : validation accessible, puis envoi.
