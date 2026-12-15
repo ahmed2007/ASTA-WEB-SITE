@@ -84,11 +84,11 @@
     <section class="section">
         <div class="container-site">
             <div class="flex flex-col gap-6 border-b border-line pb-8 lg:flex-row lg:items-center lg:justify-between">
-                <div class="flex flex-wrap gap-3" role="group" aria-label="Filtrer les projets par catégorie">
+                <div class="flex flex-wrap gap-3" role="group" aria-label="Filtrer les projets par type">
                     <button type="button" class="chip" data-filtre="tous" aria-pressed="true">Tous</button>
+                    <button type="button" class="chip" data-filtre="tertiaire" aria-pressed="false">Tertiaire</button>
                     <button type="button" class="chip" data-filtre="residentiel" aria-pressed="false">Résidentiel</button>
-                    <button type="button" class="chip" data-filtre="commercial" aria-pressed="false">Tertiaire &amp; commerces</button>
-                    <button type="button" class="chip" data-filtre="renovation" aria-pressed="false">Rénovation</button>
+                    <button type="button" class="chip" data-filtre="rehabilitation" aria-pressed="false">Réhabilitation</button>
                     <button type="button" class="chip" data-filtre="public" aria-pressed="false">Équipement public</button>
                 </div>
                 <p class="text-sm text-mute" aria-live="polite" data-projets-compteur></p>
@@ -120,6 +120,8 @@
                     <div><dt class="text-mute">Année</dt><dd class="mt-1 font-semibold" data-d-annee></dd></div>
                     <div><dt class="text-mute">Surface</dt><dd class="mt-1 font-semibold" data-d-surface></dd></div>
                 </dl>
+                <h3 class="mt-8 text-sm font-semibold uppercase tracking-[0.2em]">Missions réalisées</h3>
+                <ul class="mt-4 space-y-3 text-ink-soft" data-d-missions></ul>
                 <h3 class="mt-8 text-sm font-semibold uppercase tracking-[0.2em]">Points clés</h3>
                 <ul class="mt-4 space-y-3 text-ink-soft" data-d-points></ul>
             </div>
@@ -183,12 +185,12 @@
                 </div>
 
                 <div class="lg:col-span-2">
-                    <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-white">Expertises</h2>
+                    <h2 class="text-xs font-semibold uppercase tracking-[0.2em] text-white">Projets</h2>
                     <ul class="mt-5 space-y-3 text-sm">
-                        <li><a href="services.html#conception" class="transition hover:text-white">Conception</a></li>
-                        <li><a href="services.html#residentiel" class="transition hover:text-white">Résidentiel</a></li>
-                        <li><a href="services.html#tertiaire" class="transition hover:text-white">Tertiaire &amp; commerces</a></li>
-                        <li><a href="services.html#durable" class="transition hover:text-white">Architecture durable</a></li>
+                        <li><a href="projets.html?type=tertiaire" class="transition hover:text-white">Tertiaire</a></li>
+                        <li><a href="projets.html?type=residentiel" class="transition hover:text-white">Résidentiel</a></li>
+                        <li><a href="projets.html?type=rehabilitation" class="transition hover:text-white">Réhabilitation</a></li>
+                        <li><a href="projets.html?type=public" class="transition hover:text-white">Équipement public</a></li>
                     </ul>
                 </div>
 

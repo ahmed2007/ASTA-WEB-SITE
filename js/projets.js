@@ -24,6 +24,7 @@
           <p class="text-xs uppercase tracking-[0.2em] text-mute">${echapper(p.lieu)} · ${p.annee}</p>
           <h3 class="title-md mt-2 text-2xl">${echapper(p.titre)}</h3>
           <p class="mt-3 leading-relaxed text-ink-soft">${echapper(p.resume)}</p>
+          <ul class="mt-4 flex flex-wrap gap-2" aria-label="Missions réalisées">${p.missions.map((m) => `<li class="rounded-full bg-stone px-3 py-1 text-xs font-medium text-ink-soft">${echapper(m)}</li>`).join('')}</ul>
           <button type="button" class="link-arrow mt-6 after:absolute after:inset-0" data-ouvrir="${p.id}">
             Voir le projet<span class="sr-only"> ${echapper(p.titre)}</span> <span aria-hidden="true">→</span>
           </button>
@@ -34,7 +35,7 @@
   // ── Filtres ──
   const filtrer = (cle) => {
     let visibles = 0;
-    grille.querySelectorAll('li').forEach((li) => {
+    grille.querySelectorAll(':scope > li').forEach((li) => {
       const ok = cle === 'tous' || li.dataset.categories.split(' ').includes(cle);
       li.hidden = !ok;
       if (ok) { visibles += 1; li.classList.add('is-visible'); }
@@ -43,7 +44,9 @@
     if (compteur) compteur.textContent = `${visibles} projet${visibles > 1 ? 's' : ''}`;
   };
   filtres.forEach((b) => b.addEventListener('click', () => filtrer(b.dataset.filtre)));
-  filtrer('tous');
+  // Lien direct vers un type : projets.html?type=residentiel
+  const typeDemande = new URLSearchParams(location.search).get('type');
+  filtrer(categories[typeDemande] ? typeDemande : 'tous');
 
   // ── Fiche détaillée ──
   const remplir = (i) => {
@@ -57,6 +60,7 @@
     dialogue.querySelector('[data-d-lieu]').textContent = p.lieu;
     dialogue.querySelector('[data-d-annee]').textContent = p.annee;
     dialogue.querySelector('[data-d-surface]').textContent = p.surface;
+    dialogue.querySelector('[data-d-missions]').innerHTML = p.missions.map((t) => `<li class="flex gap-3"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-asta"></span>${echapper(t)}</li>`).join('');
     dialogue.querySelector('[data-d-points]').innerHTML = p.points.map((t) => `<li class="flex gap-3"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brass"></span>${echapper(t)}</li>`).join('');
     dialogue.scrollTop = 0;
     history.replaceState(null, '', `#${p.id}`);
