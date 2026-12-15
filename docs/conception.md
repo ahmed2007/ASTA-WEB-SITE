@@ -63,3 +63,22 @@ Ton : sobre, élégant, « atelier d'architecture » — beaucoup de blanc, de b
 - [ ] **A8** — Contenus réels (D3, D4) — bloqué : informations d'Ahmed.
 - [ ] **A9** — Envoi réel du formulaire (D2) — bloqué : choix du service + clé.
 - [x] **A10** — Mise en ligne sur Vercel : https://asta-web-site.vercel.app (build `dist/`, aperçu validé puis production).
+
+## Refonte de l'accueil — décisions du 15/12/2026 (Ahmed)
+
+Cahier des charges complet : doc « Cahier des charges – Site vitrine Asta (refonte de l'accueil) ». Décisions :
+- Bouton et appel à l'action « Prendre rendez-vous » conservés, sans le mot « offert ». « Consultation gratuite » retirée du hero.
+- Vert ASTA `#1e3c26` pour l'en-tête seulement ; le reste du site garde sa palette (encre, laiton).
+- En-tête blanc en permanence, logo à gauche (`img/logo.png`, issu de la version essai).
+- Statistiques (150+, 10+, 95 %, 12) retirées partout : pas de chiffres réels (D3).
+- Architecture & synthèse : deux boutons (Architecture, Synthèse) qui affichent leurs étapes.
+- Expertises remplacées par des projets classés par type : Tertiaire, Résidentiel, Réhabilitation, Équipement public ; chaque fiche liste les missions réalisées.
+- Section Valeurs (six valeurs) en bas de l'accueil ; témoignage d'exemple retiré jusqu'à un vrai témoignage.
+- Menu : « Services » conservé.
+- Données réelles et photos : plus tard, via l'agent RAG construit avec ChatGPT sur le dossier d'affaires (accord du fondateur requis).
+
+- [x] **A12** — En-tête blanc et vert sur les six pages.
+- [ ] **A13** — Hero : retrait de « Consultation gratuite » et des statistiques ; chiffres retirés partout ; « offert » retiré.
+- [ ] **A14** — Boutons Architecture / Synthèse et leurs étapes.
+- [ ] **A15** — Projets par type (Tertiaire, Résidentiel, Réhabilitation, Équipement public) avec missions réalisées.
+- [ ] **A16** — Section Valeurs ; témoignage d'exemple retiré.

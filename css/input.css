@@ -15,6 +15,8 @@
   --color-brass: #8c6a43;        /* accent (4,9:1 sur blanc) */
   --color-brass-dark: #6f5434;   /* accent sur fond pierre / survol */
   --color-brass-light: #d2b58c;  /* accent sur fond sombre */
+  --color-asta: #1e3c26;         /* vert ASTA : en-tête (contraste 11:1 sur blanc) */
+  --color-asta-dark: #14291a;    /* vert ASTA au survol */
 
   --font-display: "DM Serif Display", Georgia, "Times New Roman", serif;
   --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -24,7 +26,7 @@
 
 /* ───────────── Base ───────────── */
 @layer base {
-  html { scroll-behavior: smooth; scroll-padding-top: 6rem; -webkit-text-size-adjust: 100%; }
+  html { scroll-behavior: smooth; scroll-padding-top: 7rem; -webkit-text-size-adjust: 100%; }
   body { @apply bg-paper text-ink font-sans antialiased; }
   h1, h2, h3 { text-wrap: balance; }
   p { text-wrap: pretty; }
@@ -56,6 +58,7 @@
   }
   .btn-primary { @apply bg-ink text-white hover:bg-brass-dark; }
   .btn-accent { @apply bg-brass text-white hover:bg-brass-dark; }
+  .btn-asta { @apply inline-flex items-center justify-center gap-2 rounded-full bg-asta px-7 py-3.5 text-sm font-semibold tracking-wide text-white transition duration-300 hover:bg-asta-dark; }
   .btn-outline { @apply border border-ink/20 text-ink hover:border-ink hover:bg-ink hover:text-white; }
   .btn-light { @apply bg-white text-ink hover:bg-brass-light; }
   .btn-outline-light { @apply border border-white/40 text-white hover:bg-white hover:text-ink; }
@@ -119,21 +122,23 @@
   background: var(--color-ink); color: #fff; font-weight: 600; font-size: .875rem; transition: top .2s;
 }
 .skip-link:focus { top: 1rem; }
+/* En-tête blanc en permanence, logo à gauche, vert ASTA */
 .site-header {
   position: fixed; inset-inline: 0; top: 0; z-index: 50; color: var(--color-ink);
-  background: rgb(251 250 247 / .92); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--color-line);
-  transition: background-color .4s, color .4s, border-color .4s, box-shadow .4s;
+  background: #fff; border-bottom: 1px solid var(--color-line);
+  transition: box-shadow .4s;
 }
-.site-header.is-top { background: transparent; border-color: transparent; color: #fff; backdrop-filter: none; -webkit-backdrop-filter: none; }
-.site-header.is-top .nav-link { color: rgb(255 255 255 / .78); }
-.site-header.is-top .nav-link:hover, .site-header.is-top .nav-link[aria-current="page"] { color: #fff; }
-.site-header .logo { mix-blend-mode: multiply; transition: filter .4s; }
-.site-header.is-top .logo, .site-footer .logo { filter: invert(1); mix-blend-mode: screen; }
-.btn-header { background: var(--color-ink); color: #fff; }
-.btn-header:hover { background: var(--color-brass-dark); }
-.site-header.is-top .btn-header { background: #fff; color: var(--color-ink); }
-.site-header.is-top .btn-header:hover { background: var(--color-brass-light); }
+.site-header.is-scrolled { box-shadow: 0 2px 18px rgb(26 28 26 / .08); }
+.site-header .nav-link { color: var(--color-ink-soft); }
+.site-header .nav-link:hover, .site-header .nav-link[aria-current="page"] { color: var(--color-asta); }
+.site-header .nav-link::after { background: var(--color-asta); }
+.site-header .logo { transition: transform .3s; }
+.site-header a:hover .logo { transform: scale(1.04); }
+.site-header :focus-visible { outline-color: var(--color-asta); }
+.btn-header { background: var(--color-asta); color: #fff; }
+.btn-header:hover { background: var(--color-asta-dark); }
+/* Logo du pied de page (fond sombre) : JPEG sur gris clair, inversé */
+.site-footer .logo { filter: invert(1); mix-blend-mode: screen; }
 .burger { display: grid; gap: 5px; width: 22px; }
 .burger span { display: block; height: 2px; border-radius: 2px; background: currentColor; transition: transform .3s, opacity .3s; }
 [aria-expanded="true"] .burger span:nth-child(1) { transform: translateY(7px) rotate(45deg); }

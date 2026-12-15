@@ -11,17 +11,13 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
 });
 
-// En-tête : transparent au-dessus du hero, opaque dès qu'on défile
+// En-tête : blanc en permanence ; une ombre légère apparaît dès qu'on défile
 function initEnTete() {
   const entete = document.querySelector('[data-header]');
   if (!entete) return;
-  const maj = () => {
-    const menuOuvert = entete.querySelector('[data-menu-toggle]')?.getAttribute('aria-expanded') === 'true';
-    entete.classList.toggle('is-top', window.scrollY < 40 && !menuOuvert);
-  };
+  const maj = () => entete.classList.toggle('is-scrolled', window.scrollY > 8);
   maj();
   window.addEventListener('scroll', maj, { passive: true });
-  entete.addEventListener('menu:change', maj);
 }
 
 // Menu mobile accessible : aria-expanded, Échap, fermeture au clic sur un lien ou au passage en desktop
