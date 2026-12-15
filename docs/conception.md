@@ -81,4 +81,4 @@ Cahier des charges complet : doc « Cahier des charges – Site vitrine Asta (re
 - [x] **A13** — Hero : retrait de « Consultation gratuite » et des statistiques ; chiffres retirés partout ; « offert » retiré.
 - [x] **A14** — Boutons Architecture / Synthèse et leurs étapes.
 - [x] **A15** — Projets par type (Tertiaire, Résidentiel, Réhabilitation, Équipement public) avec missions réalisées.
-- [ ] **A16** — Section Valeurs ; témoignage d'exemple retiré.
+- [x] **A16** — Section Valeurs ; témoignage d'exemple retiré.
