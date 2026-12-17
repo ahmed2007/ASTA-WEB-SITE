@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://asta-architecture.fr/sitemap.xml
+Sitemap: https://asta-web-site.vercel.app/sitemap.xml

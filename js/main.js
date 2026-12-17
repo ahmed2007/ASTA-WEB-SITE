@@ -76,11 +76,12 @@ function initEtapes() {
 // Formulaire de contact : validation accessible, puis envoi.
 // Tant qu'aucun service d'envoi n'est choisi (docs/conception.md, D2), on ouvre la messagerie
 // avec le message pré-rempli. Pour brancher un service : renseigner data-endpoint sur le <form>.
-const ADRESSE_ATELIER = 'contact@asta-architecture.fr';
+const ADRESSE_ATELIER = 'h.sghaier@atelier-asta.fr';
 
 function initFormulaireContact() {
   const form = document.querySelector('[data-contact-form]');
   if (!form) return;
+  form.hidden = false;
   const statut = form.querySelector('[data-form-statut]');
 
   const messages = {
@@ -132,7 +133,7 @@ function initFormulaireContact() {
       if (endpoint) {
         const rep = await fetch(endpoint, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
         if (!rep.ok) throw new Error(`HTTP ${rep.status}`);
-        afficherStatut(`<p class="font-semibold">Merci ${echapperHtml(d.prenom)}, votre message est bien parti.</p><p class="mt-2 text-ink-soft">Nous vous répondons sous 48 heures ouvrées.</p>`);
+        afficherStatut(`<p class="font-semibold">Merci ${echapperHtml(d.prenom)}, votre message est bien parti.</p>`);
         form.reset();
       } else {
         const sujet = `Demande de projet — ${d.projet} — ${d.prenom} ${d.nom}`;
@@ -141,7 +142,7 @@ function initFormulaireContact() {
           `Type de projet : ${d.projet}`, `Budget : ${d.budget || 'À définir'}`, '', d.message,
         ].join('\n');
         window.location.href = `mailto:${ADRESSE_ATELIER}?subject=${encodeURIComponent(sujet)}&body=${encodeURIComponent(corps)}`;
-        afficherStatut(`<p class="font-semibold">Votre messagerie s'ouvre avec le message pré-rempli : il ne reste qu'à l'envoyer.</p><p class="mt-2 text-ink-soft">Rien ne s'ouvre ? Écrivez-nous directement à <a class="underline" href="mailto:${ADRESSE_ATELIER}">${ADRESSE_ATELIER}</a> ou appelez le <a class="underline" href="tel:+33123456789">01 23 45 67 89</a>.</p>`);
+        afficherStatut(`<p class="font-semibold">Votre messagerie s'ouvre avec le message pré-rempli : il ne reste qu'à l'envoyer.</p><p class="mt-2 text-ink-soft">Rien ne s'ouvre ? Écrivez-nous directement à <a class="underline" href="mailto:${ADRESSE_ATELIER}">${ADRESSE_ATELIER}</a> ou appelez le <a class="underline" href="tel:+33670924181">06 70 92 41 81</a>.</p>`);
       }
     } catch {
       afficherStatut(`<p class="font-semibold text-red-700">L'envoi n'a pas abouti.</p><p class="mt-2 text-ink-soft">Réessayez dans un instant, ou écrivez-nous à <a class="underline" href="mailto:${ADRESSE_ATELIER}">${ADRESSE_ATELIER}</a>.</p>`);
