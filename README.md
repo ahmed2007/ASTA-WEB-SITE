@@ -29,7 +29,7 @@ Pour Claude Code : voir `CLAUDE.md`, les skills `/reprendre`, `/cloturer-tache`,
 
 ## Reprendre ici
 
-- **A8 portfolio, 17/12/2026** — Six projets documentés en ligne après publication, quatre perspectives et deux dessins. Trois projets en accueil. Les missions, surfaces et dates restent à confirmer.
+- **A8 portfolio, 17/12/2026** — Quatre projets illustrés par des perspectives 3D. Trois projets en accueil. Les missions, surfaces et dates restent à confirmer.
 - **Fait** : A0 → A7 (mise en place Claude Code, build Tailwind, système visuel, en-tête/pied communs, 5 pages refaites, portfolio filtrable + fiche, formulaire validé, SEO, 404) ; A12 → A16 : refonte de l'accueil (voir `docs/conception.md`, décisions du 15/12/2026).
 - **À faire (bloqué par Ahmed)** :
   - A8 / D3–D4 : contenus réels (coordonnées, équipe, projets, chiffres, témoignage, liens réseaux sociaux, domaine). Les contenus actuels sont des exemples.
