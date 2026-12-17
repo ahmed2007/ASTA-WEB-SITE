@@ -9,6 +9,7 @@
   if (!grille || !dialogue) return;
 
   const echapper = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  const libelle = (p) => [categories[p.categories[0]], p.exemple ? 'Exemple fictif' : 'Perspective 3D'].join(' · ');
   let courant = -1;
 
   // ── Grille ──
@@ -18,13 +19,13 @@
         <div class="relative overflow-hidden">
           <img src="${p.image}" alt="${echapper(p.alt)}" loading="lazy" width="1200" height="800"
                class="aspect-[4/3] w-full bg-stone object-cover transition duration-700 group-hover:scale-105">
-          <span class="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-ink">${echapper(categories[p.categories[0]])}</span>
+          <span class="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-ink">${echapper(libelle(p))}</span>
         </div>
         <div class="p-6">
-          <p class="text-xs uppercase tracking-[0.2em] text-mute">${echapper(p.lieu)} · ${p.annee}</p>
+          <p class="text-xs uppercase tracking-[0.2em] text-mute">${echapper(p.lieu)}${p.annee ? ' · ' + p.annee : ''}</p>
           <h3 class="title-md mt-2 text-2xl">${echapper(p.titre)}</h3>
           <p class="mt-3 leading-relaxed text-ink-soft">${echapper(p.resume)}</p>
-          <ul class="mt-4 flex flex-wrap gap-2" aria-label="Missions réalisées">${p.missions.map((m) => `<li class="rounded-full bg-stone px-3 py-1 text-xs font-medium text-ink-soft">${echapper(m)}</li>`).join('')}</ul>
+          <ul ${p.missions.length ? '' : 'hidden'} class="mt-4 flex flex-wrap gap-2" aria-label="Missions réalisées">${p.missions.map((m) => `<li class="rounded-full bg-stone px-3 py-1 text-xs font-medium text-ink-soft">${echapper(m)}</li>`).join('')}</ul>
           <button type="button" class="link-arrow mt-6 after:absolute after:inset-0" data-ouvrir="${p.id}">
             Voir le projet<span class="sr-only"> ${echapper(p.titre)}</span> <span aria-hidden="true">→</span>
           </button>
@@ -54,13 +55,18 @@
     courant = i;
     dialogue.querySelector('[data-d-image]').src = p.image.replace('w=1200', 'w=1600');
     dialogue.querySelector('[data-d-image]').alt = p.alt;
-    dialogue.querySelector('[data-d-categorie]').textContent = p.categories.map((c) => categories[c]).join(' · ');
+    dialogue.querySelector('[data-d-categorie]').textContent = libelle(p);
     dialogue.querySelector('[data-d-titre]').textContent = p.titre;
     dialogue.querySelector('[data-d-description]').textContent = p.description;
     dialogue.querySelector('[data-d-lieu]').textContent = p.lieu;
-    dialogue.querySelector('[data-d-annee]').textContent = p.annee;
-    dialogue.querySelector('[data-d-surface]').textContent = p.surface;
-    dialogue.querySelector('[data-d-missions]').innerHTML = p.missions.map((t) => `<li class="flex gap-3"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-asta"></span>${echapper(t)}</li>`).join('');
+    for (const champ of ['annee', 'surface']) {
+      const valeur = dialogue.querySelector(`[data-d-${champ}]`);
+      valeur.textContent = p[champ] ?? '';
+      valeur.parentElement.hidden = !p[champ];
+    }
+    const missions = dialogue.querySelector('[data-d-missions]');
+    missions.hidden = missions.previousElementSibling.hidden = !p.missions.length;
+    missions.innerHTML = p.missions.map((t) => `<li class="flex gap-3"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-asta"></span>${echapper(t)}</li>`).join('');
     dialogue.querySelector('[data-d-points]').innerHTML = p.points.map((t) => `<li class="flex gap-3"><span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brass"></span>${echapper(t)}</li>`).join('');
     dialogue.scrollTop = 0;
     history.replaceState(null, '', `#${p.id}`);
@@ -95,7 +101,7 @@
     grille.querySelector(`[data-ouvrir="${projets[courant]?.id}"]`)?.focus();
   });
 
-  // Lien direct : projets.html#villa-vincennes
+  // Lien direct : projets.html#centre-medical-roissy
   if (location.hash) ouvrir(decodeURIComponent(location.hash.slice(1)));
   window.addEventListener('hashchange', () => ouvrir(decodeURIComponent(location.hash.slice(1))));
 })();

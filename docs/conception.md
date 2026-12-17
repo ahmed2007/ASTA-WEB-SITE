@@ -60,7 +60,8 @@ Ton : sobre, élégant, « atelier d'architecture » — beaucoup de blanc, de b
 - [x] **A5** — Projets : filtres et fiche modale fonctionnels (bugs : fonctions absentes), données dans `js/projets-data.js`, accessibilité clavier.
 - [x] **A6** — Services, À propos, Contact refaits ; FAQ en `<details>` ; formulaire validé avec retour visible (plus d'`alert`).
 - [x] **A7** — SEO et qualité : métadonnées Open Graph, favicon, `sitemap.xml`, `robots.txt`, `404.html`, chiffres cohérents, `loading="lazy"`.
-- [ ] **A8** — Contenus réels (D3, D4) — bloqué : informations d'Ahmed.
+- [x] **A8.1** — Centre médical de Roissy-en-Brie, perspective autorisée, accueil et portfolio.
+- [ ] **A8** — Contenus réels (D3, D4) — en cours, autres références à valider.
 - [ ] **A9** — Envoi réel du formulaire (D2) — bloqué : choix du service + clé.
 - [x] **A10** — Mise en ligne sur Vercel : https://asta-web-site.vercel.app (build `dist/`, aperçu validé puis production).
 
