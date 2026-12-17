@@ -9,24 +9,24 @@
   if (!grille || !dialogue) return;
 
   const echapper = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-  const libelle = (p) => [categories[p.categories[0]], p.exemple ? 'Exemple fictif' : 'Perspective 3D'].join(' · ');
+  const libelle = (p) => [categories[p.categories[0]], p.support].join(' · ');
   let courant = -1;
 
   // ── Grille ──
   grille.innerHTML = projets.map((p) => `
     <li class="reveal" data-categories="${p.categories.join(' ')}">
-      <article class="group relative h-full overflow-hidden rounded-2xl border border-line bg-white transition duration-300 hover:-translate-y-1 hover:shadow-[0_20px_50px_-20px_rgb(26_28_26/0.25)]">
+      <article class="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white transition duration-300 hover:-translate-y-1 hover:shadow-[0_20px_50px_-20px_rgb(26_28_26/0.25)]">
         <div class="relative overflow-hidden">
           <img src="${p.image}" alt="${echapper(p.alt)}" loading="lazy" width="1200" height="800"
-               class="aspect-[4/3] w-full bg-stone object-cover transition duration-700 group-hover:scale-105">
-          <span class="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-ink">${echapper(libelle(p))}</span>
+               class="aspect-[16/10] w-full bg-stone object-cover transition duration-700 group-hover:scale-105">
+          <span class="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-ink">${echapper(categories[p.categories[0]])}</span>
         </div>
-        <div class="p-6">
-          <p class="text-xs uppercase tracking-[0.2em] text-mute">${echapper(p.lieu)}${p.annee ? ' · ' + p.annee : ''}</p>
+        <div class="flex flex-1 flex-col items-start p-6">
+          <p class="text-xs uppercase tracking-[0.2em] text-mute">${echapper([p.lieu, p.support].filter(Boolean).join(' · '))}${p.annee ? ' · ' + p.annee : ''}</p>
           <h3 class="title-md mt-2 text-2xl">${echapper(p.titre)}</h3>
           <p class="mt-3 leading-relaxed text-ink-soft">${echapper(p.resume)}</p>
           <ul ${p.missions.length ? '' : 'hidden'} class="mt-4 flex flex-wrap gap-2" aria-label="Missions réalisées">${p.missions.map((m) => `<li class="rounded-full bg-stone px-3 py-1 text-xs font-medium text-ink-soft">${echapper(m)}</li>`).join('')}</ul>
-          <button type="button" class="link-arrow mt-6 after:absolute after:inset-0" data-ouvrir="${p.id}">
+          <button type="button" class="link-arrow mt-auto pt-6 after:absolute after:inset-0" data-ouvrir="${p.id}">
             Voir le projet<span class="sr-only"> ${echapper(p.titre)}</span> <span aria-hidden="true">→</span>
           </button>
         </div>
@@ -42,6 +42,7 @@
       if (ok) { visibles += 1; li.classList.add('is-visible'); }
     });
     filtres.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filtre === cle)));
+    dialogue.querySelector('[data-d-prec]').parentElement.hidden = visibles < 2;
     if (compteur) compteur.textContent = `${visibles} projet${visibles > 1 ? 's' : ''}`;
   };
   filtres.forEach((b) => b.addEventListener('click', () => filtrer(b.dataset.filtre)));
@@ -53,12 +54,14 @@
   const remplir = (i) => {
     const p = projets[i];
     courant = i;
-    dialogue.querySelector('[data-d-image]').src = p.image.replace('w=1200', 'w=1600');
+    dialogue.querySelector('[data-d-image]').src = p.image;
     dialogue.querySelector('[data-d-image]').alt = p.alt;
     dialogue.querySelector('[data-d-categorie]').textContent = libelle(p);
     dialogue.querySelector('[data-d-titre]').textContent = p.titre;
     dialogue.querySelector('[data-d-description]').textContent = p.description;
-    dialogue.querySelector('[data-d-lieu]').textContent = p.lieu;
+    const lieu = dialogue.querySelector('[data-d-lieu]');
+    lieu.textContent = p.lieu || '';
+    lieu.closest('dl').hidden = !p.lieu && !p.annee && !p.surface;
     for (const champ of ['annee', 'surface']) {
       const valeur = dialogue.querySelector(`[data-d-${champ}]`);
       valeur.textContent = p[champ] ?? '';
@@ -74,12 +77,14 @@
   const ouvrir = (id) => {
     const i = projets.findIndex((p) => p.id === id);
     if (i < 0) return;
+    if (grille.children[i].hidden) filtrer('tous');
     remplir(i);
     if (!dialogue.open) dialogue.showModal();
     dialogue.querySelector('[data-d-fermer]').focus();
   };
   const voisin = (pas) => {
     const visibles = projets.map((p, i) => i).filter((i) => !grille.children[i].hidden);
+    if (visibles.length < 2) return;
     const pos = visibles.indexOf(courant);
     remplir(visibles[(pos + pas + visibles.length) % visibles.length]);
   };
@@ -102,6 +107,6 @@
   });
 
   // Lien direct : projets.html#centre-medical-roissy
-  if (location.hash) ouvrir(decodeURIComponent(location.hash.slice(1)));
-  window.addEventListener('hashchange', () => ouvrir(decodeURIComponent(location.hash.slice(1))));
+  if (location.hash) ouvrir(location.hash.slice(1));
+  window.addEventListener('hashchange', () => ouvrir(location.hash.slice(1)));
 })();

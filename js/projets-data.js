@@ -1,8 +1,5 @@
 // Données du portfolio — source unique pour la grille et la fiche détaillée.
 // Chaque projet a un seul type (categories[0]) et une liste de missions réalisées (missions).
-// A8 : les fiches fictives sont signalées individuellement.
-const img = (id, w = 1200) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`;
-
 window.ASTA_CATEGORIES = {
   tertiaire: 'Tertiaire',
   residentiel: 'Résidentiel',
@@ -14,6 +11,7 @@ window.ASTA_PROJETS = [
   {
     id: 'centre-medical-roissy',
     titre: 'Centre médical',
+    support: 'Perspective 3D',
     categories: ['tertiaire'],
     lieu: 'Roissy-en-Brie (77)',
     image: 'img/centre-medical-roissy.jpg',
@@ -24,107 +22,98 @@ window.ASTA_PROJETS = [
     missions: [],
   },
   {
-    exemple: true,
-    id: 'defense',
-    titre: "Centre d'affaires La Défense",
-    categories: ['tertiaire'],
-    annee: 2022, lieu: 'Puteaux (92)', surface: '12 000 m²',
-    image: img('1486406146926-c627a92ad1ab'),
-    alt: 'Immeuble de bureaux vitré',
-    resume: 'Immeuble de bureaux de 15 étages certifié HQE. Plateaux modulables et gestion technique intelligente.',
-    description: "Des plateaux libres de 800 m² peuvent accueillir aussi bien des bureaux cloisonnés que des espaces ouverts. La double peau vitrée réduit les besoins en climatisation tout en offrant une vue dégagée sur le quartier.",
-    points: ['Certification HQE niveau Excellent', 'Double peau ventilée', 'Terrasses accessibles à chaque étage', 'Gestion technique centralisée'],
-    missions: ['Faisabilité', 'Conception', 'Démarches administratives', 'Suivi de chantier'],
+    "id": "maison-roissy",
+    "titre": "Maison sous les tuiles",
+    "categories": [
+      "residentiel"
+    ],
+    "lieu": "Roissy-en-Brie (77)",
+    "support": "Perspective 3D",
+    "image": "img/maison-roissy.jpg",
+    "alt": "Façade sur rue avec un balcon filant, une large lucarne et des toits de tuiles rouges",
+    "resume": "Une lucarne large et basse reprend la ligne du balcon au-dessus du jardin.",
+    "description": "Depuis la rue, deux lignes horizontales se répondent. La première suit le garde-corps du balcon, la seconde souligne la lucarne qui traverse la toiture. Sur le côté, un pignon plus étroit marque le passage vers la cour.",
+    "points": [
+      "Balcon filant",
+      "Lucarne en toiture",
+      "Accès latéral à la cour"
+    ],
+    "missions": []
   },
   {
-    exemple: true,
-    id: 'haussmann',
-    titre: 'Appartement haussmannien',
-    categories: ['rehabilitation'],
-    annee: 2023, lieu: 'Paris 8e', surface: '120 m²',
-    image: img('1560448204-e02f11c3d0e2'),
-    alt: "Séjour d'un appartement haussmannien rénové",
-    resume: 'Rénovation complète d\'un appartement parisien : le charme de l\'ancien, le confort d\'aujourd\'hui.',
-    description: "Moulures, parquet point de Hongrie et cheminées ont été restaurés. La cuisine, autrefois isolée au fond de l'appartement, s'ouvre désormais sur la pièce de vie grâce à une verrière d'atelier.",
-    points: ['Restauration des éléments d\'origine', 'Verrière sur mesure', 'Isolation phonique des planchers', 'Mise aux normes électriques complète'],
-    missions: ['Relevé', 'Faisabilité', 'Conception', 'Suivi de chantier'],
+    "id": "parvis",
+    "titre": "Le chemin du parvis",
+    "categories": [
+      "public"
+    ],
+    "lieu": "",
+    "support": "Perspective 3D",
+    "image": "img/parvis.jpg",
+    "alt": "Perspective aérienne du chemin piéton qui traverse le jardin entre le stationnement et la mosquée",
+    "resume": "Depuis le parking, une allée claire traverse le jardin et conduit les piétons vers la mosquée.",
+    "description": "Dans le prolongement du passage piéton, l’allée dessine une ligne droite entre les pelouses. Deux rectangles sombres encadrent le chemin à mi-parcours. De part et d’autre, les voies suivent une courbe et s’écartent de cet axe central.",
+    "points": [
+      "Accès à la mosquée",
+      "Traversée piétonne",
+      "Séparation des circulations"
+    ],
+    "missions": []
   },
   {
-    exemple: true,
-    id: 'mediatheque',
-    titre: 'Médiathèque municipale',
-    categories: ['public'],
-    annee: 2021, lieu: 'Montreuil (93)', surface: '3 000 m²',
-    image: img('1521587760476-6c12a4b040da'),
-    alt: 'Salle de lecture avec rayonnages en bois',
-    resume: 'Équipement culturel avec salles de lecture, auditorium de 120 places et ateliers créatifs.',
-    description: "Pensée comme une place publique couverte, la médiathèque s'ouvre sur la ville par un grand parvis. Les espaces se répartissent du plus animé (rez-de-chaussée) au plus calme (salles d'étude sous la toiture en bois).",
-    points: ['Charpente en bois lamellé-collé', 'Auditorium modulable de 120 places', 'Accessibilité PMR intégrale', 'Éclairage naturel zénithal'],
-    missions: ['Faisabilité', 'Conception', 'Démarches administratives', 'Suivi de chantier'],
+    "id": "maison-lagny",
+    "titre": "Deux pignons sur rue",
+    "categories": [
+      "residentiel"
+    ],
+    "lieu": "Lagny-sur-Marne (77)",
+    "support": "Perspective 3D",
+    "image": "img/maison-lagny.jpg",
+    "alt": "Maison à toiture sombre avec deux avancées à pignon, l’une blanche et l’autre grise",
+    "resume": "Deux avancées de largeurs différentes encadrent l’entrée de la maison.",
+    "description": "À gauche, un cadre blanc suit la pente du toit et abrite un petit balcon. À droite, un pignon gris descend jusqu’au sol. Les garde-corps sombres et les hautes fenêtres relient ces deux parties de la façade.",
+    "points": [
+      "Jeu de retraits",
+      "Baies verticales",
+      "Contraste des parements"
+    ],
+    "missions": []
   },
   {
-    exemple: true,
-    id: 'loft-belleville',
-    titre: 'Loft Belleville',
-    categories: ['rehabilitation'],
-    annee: 2022, lieu: 'Paris 20e', surface: '180 m²',
-    image: img('1586023492125-27b2c045efd7'),
-    alt: 'Intérieur de loft lumineux avec mobilier contemporain',
-    resume: 'Ancien atelier transformé en loft : mezzanine, verrière et esprit industriel.',
-    description: "L'enjeu était de créer des espaces intimes sans perdre la générosité du volume d'origine. Une mezzanine en acier accueille les chambres, tandis que la hauteur sous plafond est préservée au-dessus du séjour.",
-    points: ['Mezzanine en acier et chêne', 'Conservation de la charpente métallique', 'Verrière de toiture remplacée', 'Chauffage au sol basse température'],
-    missions: ['Relevé', 'Conception', 'Démarches administratives'],
+    "id": "escalier-gabes",
+    "titre": "Un escalier en coupe",
+    "categories": [
+      "rehabilitation"
+    ],
+    "lieu": "Gabès, Tunisie",
+    "support": "Croquis d’étude",
+    "image": "img/escalier-gabes.jpg",
+    "alt": "Croquis en coupe de plusieurs volées d’escalier, avec des silhouettes dessinées à la main",
+    "resume": "À Gabès, une coupe à main levée explore la place disponible sous chaque volée.",
+    "description": "Combien de place reste-t-il pour passer sous l’escalier ? Sur le croquis, les silhouettes donnent l’échelle. Le regard suit les marches d’un palier à l’autre et repère les endroits où la hauteur de passage se resserre.",
+    "points": [
+      "Étude en coupe",
+      "Position des paliers",
+      "Hauteurs de passage"
+    ],
+    "missions": []
   },
   {
-    exemple: true,
-    id: 'restaurant',
-    titre: 'Restaurant Le Moderne',
-    categories: ['tertiaire'],
-    annee: 2023, lieu: 'Lyon (69)', surface: '200 m²',
-    image: img('1517248135467-4c7edcad34c4'),
-    alt: 'Salle de restaurant au design contemporain',
-    resume: 'Restaurant gastronomique au design contemporain, organisé autour d\'une cuisine ouverte.',
-    description: "La cuisine ouverte devient la scène du restaurant. Matériaux bruts, éclairage scénographique et acoustique travaillée créent une ambiance chaleureuse pour 60 couverts.",
-    points: ['Traitement acoustique sur mesure', 'Cuisine ouverte de 40 m²', 'Mobilier dessiné par l\'atelier', 'Mise en conformité ERP'],
-    missions: ['Relevé', 'Conception', 'Suivi de chantier'],
-  },
-  {
-    exemple: true,
-    id: 'maison-passive',
-    titre: 'Maison passive',
-    categories: ['residentiel'],
-    annee: 2023, lieu: 'Rambouillet (78)', surface: '200 m²',
-    image: img('1613490493576-7fde63acd811'),
-    alt: 'Maison contemporaine à toit plat entourée de verdure',
-    resume: 'Villa écologique : panneaux solaires, récupération d\'eau de pluie et matériaux biosourcés.',
-    description: "Orientation bioclimatique, isolation en fibre de bois et menuiseries triple vitrage permettent de se passer presque entièrement de chauffage. Les besoins restants sont couverts par la production solaire.",
-    points: ['Consommation de chauffage < 15 kWh/m²/an', 'Ossature bois et isolants biosourcés', 'Récupération des eaux de pluie', 'Panneaux photovoltaïques en toiture'],
-    missions: ['Relevé', 'Faisabilité', 'Conception', 'Démarches administratives', 'Suivi de chantier'],
-  },
-  {
-    exemple: true,
-    id: 'ecole',
-    titre: 'École primaire rénovée',
-    categories: ['public'],
-    annee: 2022, lieu: 'Vitry-sur-Seine (94)', surface: '1 500 m²',
-    image: img('1580582932707-520aed937b7b'),
-    alt: "Façade d'une école rénovée",
-    resume: 'Rénovation énergétique et nouveaux espaces collaboratifs pour une école des années 1970.',
-    description: "Le chantier s'est déroulé en site occupé, pendant trois étés successifs. L'isolation par l'extérieur a divisé la consommation par trois, et les anciens couloirs sont devenus des espaces de travail en petits groupes.",
-    points: ['Isolation thermique par l\'extérieur', 'Chantier en site occupé', 'Ventilation double flux', 'Cour d\'école désimperméabilisée'],
-    missions: ['Relevé', 'Faisabilité', 'Conception', 'Suivi de chantier'],
-  },
-  {
-    exemple: true,
-    id: 'showroom',
-    titre: 'Showroom automobile',
-    categories: ['tertiaire'],
-    annee: 2021, lieu: 'Boulogne-Billancourt (92)', surface: '800 m²',
-    image: img('1441986300917-64674bd600d8'),
-    alt: 'Espace d\'exposition commercial lumineux',
-    resume: 'Espace d\'exposition avec éclairage scénographique et salons clients haut de gamme.',
-    description: "Une grande nef vitrée met en scène les véhicules depuis la rue. À l'arrière, des salons plus intimes accueillent les clients pour la configuration et la livraison.",
-    points: ['Façade vitrée de 9 m de haut', 'Éclairage scénographique pilotable', 'Salons de livraison privatifs', 'Sol en béton ciré'],
-    missions: ['Conception', 'Démarches administratives', 'Suivi de chantier'],
-  },
+    "id": "releve-vaudoy",
+    "titre": "Relevé d’une maison",
+    "categories": [
+      "rehabilitation"
+    ],
+    "lieu": "Vaudoy-en-Brie (77)",
+    "support": "Relevé de façade",
+    "image": "img/releve-vaudoy.jpg",
+    "alt": "Dessin coté de la façade sur rue, avec la porte sous auvent et les fenêtres de l’étage",
+    "resume": "Sur la façade d’une maison de village, le relevé situe chaque ouverture par rapport à ses voisines.",
+    "description": "Le dessin commence à gauche par une large porte. Plus loin, un petit auvent signale l’entrée. Les cotes portées à la main précisent la largeur des baies et les distances entre elles. Elles permettent de retrouver sur le dessin les décalages entre les deux niveaux.",
+    "points": [
+      "Façade sur rue",
+      "Dimensions des baies",
+      "Relevé de l’existant"
+    ],
+    "missions": []
+  }
 ];
