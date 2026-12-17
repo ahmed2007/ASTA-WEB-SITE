@@ -31,8 +31,6 @@ Pour Claude Code : voir `CLAUDE.md`, les skills `/reprendre`, `/cloturer-tache`,
 
 - **A8 portfolio, 17/12/2026** — Quatre perspectives 3D et deux perspectives IA identifiées. Maintien de Gabès et Vaudoy à confirmer après présentation à Hamdi. Trois projets en accueil. Les missions, surfaces et dates restent à confirmer.
 - **Fait** : A0 → A7 (mise en place Claude Code, build Tailwind, système visuel, en-tête/pied communs, 5 pages refaites, portfolio filtrable + fiche, formulaire validé, SEO, 404) ; A12 → A16 : refonte de l'accueil (voir `docs/conception.md`, décisions du 15/12/2026).
-- **À faire (bloqué par Ahmed)** :
-  - A8 / D3–D4 : contenus réels (coordonnées, équipe, projets, chiffres, témoignage, liens réseaux sociaux, domaine). Les contenus actuels sont des exemples.
-  - A9 / D2 : service d'envoi du formulaire (ensuite : `data-endpoint` sur le `<form>` de `contact.html`).
-- **Non vérifié** : affichage des photos Unsplash et des icônes Font Awesome (hôtes bloqués depuis le conteneur de développement).
-- **En ligne** : https://asta-web-site.vercel.app (production Vercel, `main` @ 0dc6de7, 22/11/2026) — ⚠ contenus d'exemple encore en ligne (A8).
+- **A8.5** — Titres interactifs, fondateur, date, ville, LinkedIn, contact et métadonnées mis à jour. Coordonnées professionnelles confirmées par Ahmed.
+- **À confirmer** — Rôle exact par projet, maintien des perspectives IA et domaine public définitif. Le formulaire prépare un courriel dans la messagerie du visiteur (A9).
+- **Production** — https://asta-web-site.vercel.app via la branche main.

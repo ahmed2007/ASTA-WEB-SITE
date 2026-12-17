@@ -86,3 +86,5 @@ Cahier des charges complet : doc « Cahier des charges – Site vitrine Asta (re
 - [x] **A14** — Boutons Architecture / Synthèse et leurs étapes.
 - [x] **A15** — Projets par type (Tertiaire, Résidentiel, Réhabilitation, Équipement public) avec missions réalisées.
 - [x] **A16** — Section Valeurs ; témoignage d'exemple retiré.
+
+- [x] **A8.5** — Architecture et Synthèse dans le titre sur les deux pages. Fondateur et contact fournis par Ahmed. Création et ville selon https://annuaire-entreprises.data.gouv.fr/entreprise/atelier-asta-953799590 et formation selon https://fr.linkedin.com/in/hamdi-sghaier-7430aa33. Ne pas publier de coordonnées privées.
