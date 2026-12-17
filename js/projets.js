@@ -48,7 +48,9 @@
   filtres.forEach((b) => b.addEventListener('click', () => filtrer(b.dataset.filtre)));
   // Lien direct vers un type : projets.html?type=residentiel
   const typeDemande = new URLSearchParams(location.search).get('type');
-  filtrer(categories[typeDemande] ? typeDemande : 'tous');
+  const disponibles = new Set(['tous', ...projets.flatMap((p) => p.categories)]);
+  filtres.forEach((b) => { b.hidden = !disponibles.has(b.dataset.filtre); });
+  filtrer(disponibles.has(typeDemande) ? typeDemande : 'tous');
 
   // ── Fiche détaillée ──
   const remplir = (i) => {

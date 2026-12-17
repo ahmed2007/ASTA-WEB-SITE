@@ -77,43 +77,5 @@ window.ASTA_PROJETS = [
       "Contraste des parements"
     ],
     "missions": []
-  },
-  {
-    "id": "escalier-gabes",
-    "titre": "Un escalier en coupe",
-    "categories": [
-      "rehabilitation"
-    ],
-    "lieu": "Gabès, Tunisie",
-    "support": "Croquis d’étude",
-    "image": "img/escalier-gabes.jpg",
-    "alt": "Croquis en coupe de plusieurs volées d’escalier, avec des silhouettes dessinées à la main",
-    "resume": "À Gabès, une coupe à main levée explore la place disponible sous chaque volée.",
-    "description": "Combien de place reste-t-il pour passer sous l’escalier ? Sur le croquis, les silhouettes donnent l’échelle. Le regard suit les marches d’un palier à l’autre et repère les endroits où la hauteur de passage se resserre.",
-    "points": [
-      "Étude en coupe",
-      "Position des paliers",
-      "Hauteurs de passage"
-    ],
-    "missions": []
-  },
-  {
-    "id": "releve-vaudoy",
-    "titre": "Relevé d’une maison",
-    "categories": [
-      "rehabilitation"
-    ],
-    "lieu": "Vaudoy-en-Brie (77)",
-    "support": "Relevé de façade",
-    "image": "img/releve-vaudoy.jpg",
-    "alt": "Dessin coté de la façade sur rue, avec la porte sous auvent et les fenêtres de l’étage",
-    "resume": "Sur la façade d’une maison de village, le relevé situe chaque ouverture par rapport à ses voisines.",
-    "description": "Le dessin commence à gauche par une large porte. Plus loin, un petit auvent signale l’entrée. Les cotes portées à la main précisent la largeur des baies et les distances entre elles. Elles permettent de retrouver sur le dessin les décalages entre les deux niveaux.",
-    "points": [
-      "Façade sur rue",
-      "Dimensions des baies",
-      "Relevé de l’existant"
-    ],
-    "missions": []
   }
 ];
