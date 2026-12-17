@@ -63,6 +63,7 @@ Ton : sobre, élégant, « atelier d'architecture » — beaucoup de blanc, de b
 - [x] **A8.1** — Centre médical de Roissy-en-Brie, perspective autorisée, accueil et portfolio.
 - [x] **A8.2** — Six projets, trois en accueil. Remplacement des huit exemples par cinq fiches réelles.
 - [x] **A8.3** — Retrait des croquis de Gabès et Vaudoy. Réserver le portfolio aux photos et rendus aboutis. Exclure les brouillons et les notes manuscrites. Faire valider les visuels proposés par IA avant publication et les identifier comme perspectives d’intention.
+- [x] **A8.4** — Deux perspectives IA validées pour présentation, avec mention explicite sur les cartes et dans les fiches. Décision de maintien en attente.
 - [ ] **A8** — Contenus réels (D3, D4) — en cours, informations de l’atelier à compléter.
 - [ ] **A9** — Envoi réel du formulaire (D2) — bloqué : choix du service + clé.
 - [x] **A10** — Mise en ligne sur Vercel : https://asta-web-site.vercel.app (build `dist/`, aperçu validé puis production).

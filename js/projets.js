@@ -19,7 +19,7 @@
         <div class="relative overflow-hidden">
           <img src="${p.image}" alt="${echapper(p.alt)}" loading="lazy" width="1200" height="800"
                class="aspect-[16/10] w-full bg-stone object-cover transition duration-700 group-hover:scale-105">
-          <span class="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-ink">${echapper(categories[p.categories[0]])}</span>
+          <span class="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-ink">${echapper(p.ia ? libelle(p) : categories[p.categories[0]])}</span>
         </div>
         <div class="flex flex-1 flex-col items-start p-6">
           <p class="text-xs uppercase tracking-[0.2em] text-mute">${echapper([p.lieu, p.support].filter(Boolean).join(' · '))}${p.annee ? ' · ' + p.annee : ''}</p>
@@ -56,6 +56,7 @@
   const remplir = (i) => {
     const p = projets[i];
     courant = i;
+    dialogue.querySelector('[data-d-ia]').hidden = !p.ia;
     dialogue.querySelector('[data-d-image]').src = p.image;
     dialogue.querySelector('[data-d-image]').alt = p.alt;
     dialogue.querySelector('[data-d-categorie]').textContent = libelle(p);
