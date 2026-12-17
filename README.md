@@ -29,6 +29,7 @@ Pour Claude Code : voir `CLAUDE.md`, les skills `/reprendre`, `/cloturer-tache`,
 
 ## Reprendre ici
 
+- **A8 en cours, 17/12/2026** — Centre médical de Roissy-en-Brie en vedette et dans le portfolio. Huit exemples restent à remplacer. Confirmer les missions, la surface et les dates avant ajout.
 - **Fait** : A0 → A7 (mise en place Claude Code, build Tailwind, système visuel, en-tête/pied communs, 5 pages refaites, portfolio filtrable + fiche, formulaire validé, SEO, 404) ; A12 → A16 : refonte de l'accueil (voir `docs/conception.md`, décisions du 15/12/2026).
 - **À faire (bloqué par Ahmed)** :
   - A8 / D3–D4 : contenus réels (coordonnées, équipe, projets, chiffres, témoignage, liens réseaux sociaux, domaine). Les contenus actuels sont des exemples.

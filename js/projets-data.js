@@ -1,6 +1,6 @@
 // Données du portfolio — source unique pour la grille et la fiche détaillée.
 // Chaque projet a un seul type (categories[0]) et une liste de missions réalisées (missions).
-// ⚠ Projets et missions d'exemple : à remplacer par les réalisations réelles (docs/conception.md, D3).
+// A8 : les fiches fictives sont signalées individuellement.
 const img = (id, w = 1200) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`;
 
 window.ASTA_CATEGORIES = {
@@ -12,18 +12,19 @@ window.ASTA_CATEGORIES = {
 
 window.ASTA_PROJETS = [
   {
-    id: 'villa-vincennes',
-    titre: 'Villa Vincennes',
-    categories: ['residentiel'],
-    annee: 2023, lieu: 'Vincennes (94)', surface: '250 m²',
-    image: img('1600596542815-ffad4c1539a9'),
-    alt: 'Villa contemporaine avec piscine et jardin',
-    resume: 'Maison contemporaine avec piscine et jardin paysager. Lignes épurées et matériaux nobles.',
-    description: "Sur une parcelle étroite et en pente, la maison s'organise en demi-niveaux pour capter la lumière du sud tout en préservant l'intimité depuis la rue. Les grandes baies coulissantes effacent la limite entre séjour et jardin.",
-    points: ['Structure béton et ossature bois', 'Pompe à chaleur et plancher chauffant', 'Toiture végétalisée', 'Piscine à débordement intégrée au paysage'],
-    missions: ['Relevé', 'Faisabilité', 'Conception', 'Démarches administratives', 'Suivi de chantier'],
+    id: 'centre-medical-roissy',
+    titre: 'Centre médical',
+    categories: ['tertiaire'],
+    lieu: 'Roissy-en-Brie (77)',
+    image: 'img/centre-medical-roissy.jpg',
+    alt: 'Vue aérienne 3D du centre médical, de son auvent en bois et des deux rues bordant la parcelle',
+    resume: 'À l’angle de deux rues, un auvent en bois marque l’entrée du centre médical.',
+    description: 'À Roissy-en-Brie, le centre médical reprend les toitures en pente et les façades claires des maisons voisines. Un auvent en bois s’avance vers la rue et signale l’entrée depuis le carrefour. Derrière la haie, un arbre de haute tige ponctue le parvis. La vue aérienne montre comment le bâtiment s’inscrit dans le quartier pavillonnaire.',
+    points: ['Parcelle d’angle', 'Entrée sous auvent', 'Toitures à deux pans'],
+    missions: [],
   },
   {
+    exemple: true,
     id: 'defense',
     titre: "Centre d'affaires La Défense",
     categories: ['tertiaire'],
@@ -36,6 +37,7 @@ window.ASTA_PROJETS = [
     missions: ['Faisabilité', 'Conception', 'Démarches administratives', 'Suivi de chantier'],
   },
   {
+    exemple: true,
     id: 'haussmann',
     titre: 'Appartement haussmannien',
     categories: ['rehabilitation'],
@@ -48,6 +50,7 @@ window.ASTA_PROJETS = [
     missions: ['Relevé', 'Faisabilité', 'Conception', 'Suivi de chantier'],
   },
   {
+    exemple: true,
     id: 'mediatheque',
     titre: 'Médiathèque municipale',
     categories: ['public'],
@@ -60,6 +63,7 @@ window.ASTA_PROJETS = [
     missions: ['Faisabilité', 'Conception', 'Démarches administratives', 'Suivi de chantier'],
   },
   {
+    exemple: true,
     id: 'loft-belleville',
     titre: 'Loft Belleville',
     categories: ['rehabilitation'],
@@ -72,6 +76,7 @@ window.ASTA_PROJETS = [
     missions: ['Relevé', 'Conception', 'Démarches administratives'],
   },
   {
+    exemple: true,
     id: 'restaurant',
     titre: 'Restaurant Le Moderne',
     categories: ['tertiaire'],
@@ -84,6 +89,7 @@ window.ASTA_PROJETS = [
     missions: ['Relevé', 'Conception', 'Suivi de chantier'],
   },
   {
+    exemple: true,
     id: 'maison-passive',
     titre: 'Maison passive',
     categories: ['residentiel'],
@@ -96,6 +102,7 @@ window.ASTA_PROJETS = [
     missions: ['Relevé', 'Faisabilité', 'Conception', 'Démarches administratives', 'Suivi de chantier'],
   },
   {
+    exemple: true,
     id: 'ecole',
     titre: 'École primaire rénovée',
     categories: ['public'],
@@ -108,6 +115,7 @@ window.ASTA_PROJETS = [
     missions: ['Relevé', 'Faisabilité', 'Conception', 'Suivi de chantier'],
   },
   {
+    exemple: true,
     id: 'showroom',
     titre: 'Showroom automobile',
     categories: ['tertiaire'],
