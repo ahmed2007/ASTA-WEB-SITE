@@ -77,5 +77,33 @@ window.ASTA_PROJETS = [
       "Contraste des parements"
     ],
     "missions": []
+  },
+  {
+    id: 'escalier-gabes',
+    titre: 'Un escalier dans la lumière',
+    categories: ['rehabilitation'],
+    lieu: 'Gabès, Tunisie',
+    support: 'Perspective IA',
+    ia: true,
+    image: 'img/escalier-gabes-ia.jpg',
+    alt: 'Perspective IA de deux volées de marches en pierre claire éclairées à travers un claustra en terre cuite.',
+    resume: 'À Gabès, un claustra en terre cuite pourrait filtrer la lumière au fil des marches.',
+    description: 'Cette perspective générée par IA explore une ambiance possible à partir de la coupe de l’escalier. La lumière traverse le claustra et dessine des motifs sur le mur du palier. Une main courante en bois accompagne le changement de direction des marches. La pierre claire, le bois et la terre cuite sont des propositions de finition.',
+    points: ['Deux volées et un palier', 'Lumière latérale filtrée', 'Garde-corps à barreaux fins'],
+    missions: [],
+  },
+  {
+    id: 'releve-vaudoy',
+    titre: 'Maison de village en Brie',
+    categories: ['rehabilitation'],
+    lieu: 'Vaudoy-en-Brie (77)',
+    support: 'Perspective IA',
+    ia: true,
+    image: 'img/releve-vaudoy-ia.jpg',
+    alt: 'Perspective IA d’une façade claire avec des volets vert sauge, une double porte en bois et un auvent en tuiles.',
+    resume: 'Une proposition de façade qui conserve le rythme des ouvertures et redonne sa place à l’entrée.',
+    description: 'Cette perspective générée par IA reprend la disposition des ouvertures relevées sur rue. À côté de la grande porte en bois, un auvent en tuiles souligne l’entrée de la maison. L’enduit clair et les volets vert sauge illustrent une palette de rénovation possible.',
+    points: ['Ouvertures existantes', 'Auvent au-dessus du seuil', 'Menuiseries en bois proposées'],
+    missions: [],
   }
 ];
