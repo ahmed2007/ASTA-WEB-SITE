@@ -22,8 +22,8 @@
   },
   "homepage": "https://github.com/ahmed2007/ASTA-WEB-SITE#readme",
   "devDependencies": {
-    "@tailwindcss/cli": "^4.1.11",
-    "tailwindcss": "^4.1.11"
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
   },
   "private": true
 }
